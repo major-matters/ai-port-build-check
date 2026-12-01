@@ -1,5 +1,1680 @@
 [
  {
+  "slug": "/p/alien-trilogy-playstation-1996-ac709f7e",
+  "title": "Alien Trilogy: Remastered, a native Windows port recovered from the original executable",
+  "target": "Alien Trilogy (PlayStation, 1996)",
+  "platform": "Windows",
+  "outcome": "Partial",
+  "model": "Claude Opus 5.5, Codex GPT Sol 6.1",
+  "repos": [
+   "https://github.com/Atlantean98/Alien-Trilogy-Remastered"
+  ],
+  "other_links": [],
+  "added_at": "2026-11-30T22:19:36.178451+00:00",
+  "updated_at": "2026-11-30T22:19:36.178451+00:00"
+ },
+ {
+  "slug": "/p/raw-danger-ps2-70d6c10d",
+  "title": "Recompiled Raw Danger! (PS2) into a native Windows port with ps2-native-recomp",
+  "target": "Raw Danger! (PS2)",
+  "platform": "Windows 10/11 x64",
+  "outcome": "Works",
+  "model": "Claude Opus 5.5",
+  "repos": [
+   "https://github.com/rams95blue/rawdanger-recomp"
+  ],
+  "other_links": [],
+  "added_at": "2026-11-30T22:19:36.178451+00:00",
+  "updated_at": "2026-11-30T22:19:36.178451+00:00"
+ },
+ {
+  "slug": "/p/starlancer-6272b6e7",
+  "title": "Starlancer-OSS documentation and toolset for the original game",
+  "target": "Starlancer",
+  "platform": "Windows",
+  "outcome": "Works",
+  "model": "Claude Opus 5.5, Claude Opus 5, Claude Opus 4.8, Claude Fable 5",
+  "repos": [
+   "https://github.com/LordBlacksun/Starlancer-OSS"
+  ],
+  "other_links": [],
+  "added_at": "2026-11-30T22:19:36.178451+00:00",
+  "updated_at": "2026-11-30T22:19:36.178451+00:00"
+ },
+ {
+  "slug": "/p/madden-nfl-arcade-a022ade0",
+  "title": "Statically recompiled Madden NFL Arcade (Xbox 360) into a native PC port",
+  "target": "Madden NFL Arcade",
+  "platform": "Windows 10/11",
+  "outcome": "Works",
+  "model": "Claude Opus 5.5",
+  "repos": [
+   "https://github.com/Croxcross01/NFLMAU"
+  ],
+  "other_links": [],
+  "added_at": "2026-11-30T22:19:36.178451+00:00",
+  "updated_at": "2026-11-30T22:19:36.178451+00:00"
+ },
+ {
+  "slug": "/p/fairy-wars-th12-8-5b20f5d2",
+  "title": "Reconstructing the original Japanese TH12.8 version 1.00a executable",
+  "target": "Fairy Wars (TH12.8)",
+  "platform": "Windows i386",
+  "outcome": "Research",
+  "model": "Claude Opus 5.5, GPT 6.1 Sol, Gemini",
+  "repos": [
+   "https://github.com/N0zoM1z0/th128"
+  ],
+  "other_links": [],
+  "added_at": "2026-11-30T22:19:36.178451+00:00",
+  "updated_at": "2026-11-30T22:19:36.178451+00:00"
+ },
+ {
+  "slug": "/p/grand-theft-auto-2-88fe053b",
+  "title": "Recompiled Grand Theft Auto 2 (1999) into a native PC port using static recompilation",
+  "target": "Grand Theft Auto 2",
+  "platform": "Windows, Linux",
+  "outcome": "Works",
+  "model": "Claude Opus 5.5",
+  "repos": [
+   "https://github.com/almost-drowned-rat/Grand-Theft-Auto-2-Recompiled"
+  ],
+  "other_links": [],
+  "added_at": "2026-11-30T22:19:36.178451+00:00",
+  "updated_at": "2026-11-30T22:19:36.178451+00:00"
+ },
+ {
+  "slug": "/p/assetto-corsa-rally-d834297f",
+  "title": "Reverse-engineered Assetto Corsa Rally stage formats to generate remixed stages",
+  "target": "Assetto Corsa Rally",
+  "platform": "Windows",
+  "outcome": "Partial",
+  "model": "Claude Opus 5.5",
+  "repos": [
+   "https://github.com/vale981/acr-remixer"
+  ],
+  "other_links": [],
+  "added_at": "2026-11-30T22:19:36.178451+00:00",
+  "updated_at": "2026-11-30T22:19:36.178451+00:00"
+ },
+ {
+  "slug": "/p/gunship-2000-dd158003",
+  "title": "Ported Gunship 2000 (MS-DOS) to modern platforms using large language models",
+  "target": "Gunship 2000",
+  "platform": "Windows x64, Linux x64, Linux ARM64",
+  "outcome": "Partial",
+  "model": "",
+  "repos": [
+   "https://github.com/provector/goship2000-port"
+  ],
+  "other_links": [],
+  "added_at": "2026-11-30T22:19:36.178451+00:00",
+  "updated_at": "2026-11-30T22:19:36.178451+00:00"
+ },
+ {
+  "slug": "/p/motocross-madness-2-da165189",
+  "title": "OpenMCM2: Rust-based engine reconstruction of Motocross Madness 2 with Claude assistance",
+  "target": "Motocross Madness 2",
+  "platform": "Windows, Linux, macOS, Web",
+  "outcome": "Works",
+  "model": "Claude Opus 5.5",
+  "repos": [
+   "https://github.com/crspytopgn/openmcm2"
+  ],
+  "other_links": [
+   "https://x.com/i/status/2125729354743222498"
+  ],
+  "added_at": "2026-11-30T22:19:36.178451+00:00",
+  "updated_at": "2026-11-30T22:19:36.178451+00:00"
+ },
+ {
+  "slug": "/p/silent-hill-homecoming-pc-51a2b029",
+  "title": "Reconstructed Silent Hill: Homecoming (PC) into a matching C++ codebase with Claude",
+  "target": "Silent Hill: Homecoming (PC)",
+  "platform": "Windows 10 or 11, x64",
+  "outcome": "Research",
+  "model": "Claude Opus 5.5",
+  "repos": [
+   "https://github.com/lemiur/shh-decomp"
+  ],
+  "other_links": [],
+  "added_at": "2026-11-30T22:19:36.178451+00:00",
+  "updated_at": "2026-11-30T22:19:36.178451+00:00"
+ },
+ {
+  "slug": "/p/grand-theft-auto-2-6b1a4038",
+  "title": "Recompiled Grand Theft Auto 2 for Android using static recompilation and Claude",
+  "target": "Grand Theft Auto 2",
+  "platform": "Android 10+ (arm64)",
+  "outcome": "Works",
+  "model": "Claude Opus 5.5",
+  "repos": [
+   "https://github.com/almost-drowned-rat/Grand-Theft-Auto-2-Recompiled-Android"
+  ],
+  "other_links": [],
+  "added_at": "2026-11-30T22:19:36.178451+00:00",
+  "updated_at": "2026-11-30T22:19:36.178451+00:00"
+ },
+ {
+  "slug": "/p/nba-showtime-midway-vegas-cd44566f",
+  "title": "Recompiled NBA Showtime (Midway Vegas) into a native PC executable with Claude",
+  "target": "NBA Showtime (Midway Vegas)",
+  "platform": "PC",
+  "outcome": "Works",
+  "model": "Claude Opus 5.5",
+  "repos": [
+   "https://github.com/PlayingKarrde/NBAShowtime-Recomp"
+  ],
+  "other_links": [],
+  "added_at": "2026-11-30T22:19:36.178451+00:00",
+  "updated_at": "2026-11-30T22:19:36.178451+00:00"
+ },
+ {
+  "slug": "/p/shadow-tower-abyss-4c505730",
+  "title": "Recompiled Shadow Tower Abyss (PS2) into a native Windows port with Claude",
+  "target": "Shadow Tower Abyss",
+  "platform": "Windows 10 or 11, 64-bit",
+  "outcome": "Works",
+  "model": "Claude Fable 5.2",
+  "repos": [
+   "https://github.com/crow15669/STAR-Shadow-Tower-Abyss-Recomp"
+  ],
+  "other_links": [],
+  "added_at": "2026-11-30T22:19:36.178451+00:00",
+  "updated_at": "2026-11-30T22:19:36.178451+00:00"
+ },
+ {
+  "slug": "/p/k-on-houkago-live-f33b0e07",
+  "title": "K-on Houkago Live!! matching decompilation project performed by DavithosLab",
+  "target": "K-on Houkago Live!!",
+  "platform": "PSP",
+  "outcome": "Research",
+  "model": "",
+  "repos": [],
+  "other_links": [
+   "https://x.com/i/status/2127427092673695833"
+  ],
+  "added_at": "2026-11-30T16:30:55.441532+00:00",
+  "updated_at": "2026-11-30T16:30:55.441532+00:00"
+ },
+ {
+  "slug": "/p/gormiti-the-lords-of-nature-wii-e919538f",
+  "title": "Reconstructed Gormiti: The Lords of Nature! (Wii) into a matching C/C++ source project",
+  "target": "Gormiti: The Lords of Nature! (Wii)",
+  "platform": "Windows 10 or 11",
+  "outcome": "Research",
+  "model": "Claude",
+  "repos": [
+   "https://github.com/lemiur/gormiti-decomp"
+  ],
+  "other_links": [],
+  "added_at": "2026-11-30T08:31:27.459087+00:00",
+  "updated_at": "2026-11-30T08:31:27.459087+00:00"
+ },
+ {
+  "slug": "/p/van-helsing-original-xbox-d05e4287",
+  "title": "Recompiled Van Helsing (Original Xbox) into a native PC port with GabrielRecomp",
+  "target": "Van Helsing (Original Xbox)",
+  "platform": "Windows x64",
+  "outcome": "Research",
+  "model": "",
+  "repos": [
+   "https://github.com/johnatan28/GabrielRecomp"
+  ],
+  "other_links": [],
+  "added_at": "2026-11-30T08:01:45.3418+00:00",
+  "updated_at": "2026-11-30T08:01:45.3418+00:00"
+ },
+ {
+  "slug": "/p/rugrats-in-paris-the-movie-gbc-ca055a3d",
+  "title": "Recompiled Rugrats in Paris: The Movie (GBC) into a native C Windows port with Claude",
+  "target": "Rugrats in Paris: The Movie (GBC)",
+  "platform": "Windows 10/11 x64",
+  "outcome": "Works",
+  "model": "Claude",
+  "repos": [
+   "https://github.com/goblinbutler-was-taken/RugratsParisRecomp"
+  ],
+  "other_links": [],
+  "added_at": "2026-11-30T08:01:19.35458+00:00",
+  "updated_at": "2026-11-30T08:01:19.35458+00:00"
+ },
+ {
+  "slug": "/p/open-city-builder-ad509a58",
+  "title": "Decompiled a 2003 city-building game into a native Linux C++ port with Claude",
+  "target": "Open City Builder",
+  "platform": "Linux",
+  "outcome": "Partial",
+  "model": "Claude",
+  "repos": [
+   "https://github.com/codingncaffeine/Open-City-Builder"
+  ],
+  "other_links": [],
+  "added_at": "2026-11-30T08:01:00.427066+00:00",
+  "updated_at": "2026-11-30T08:01:00.427066+00:00"
+ },
+ {
+  "slug": "/p/super-mario-odyssey-a407893d",
+  "title": "Recompiled Super Mario Odyssey (Switch) into a native iOS port with Claude",
+  "target": "Super Mario Odyssey",
+  "platform": "iOS",
+  "outcome": "Research",
+  "model": "Claude",
+  "repos": [
+   "https://github.com/ajellia81-cmd/SMO-iOS"
+  ],
+  "other_links": [],
+  "added_at": "2026-11-30T07:31:36.801944+00:00",
+  "updated_at": "2026-11-30T07:31:36.801944+00:00"
+ },
+ {
+  "slug": "/p/skyrim-special-edition-99b45f8a",
+  "title": "DovahKin re-implements Skyrim Special Edition assets in Unreal Engine 5.",
+  "target": "Skyrim Special Edition",
+  "platform": "Windows 10 / 11 64-bit",
+  "outcome": "Research",
+  "model": "Claude, Gemini, OpenAI GPT, Codex",
+  "repos": [
+   "https://github.com/DovaSinS/DovaSins-Skyrim"
+  ],
+  "other_links": [],
+  "added_at": "2026-11-30T07:31:09.449399+00:00",
+  "updated_at": "2026-11-30T07:31:09.449399+00:00"
+ },
+ {
+  "slug": "/p/fallout-new-vegas-9937734a",
+  "title": "Nukacola reads Fallout: New Vegas game files into an Unreal Engine 5 project",
+  "target": "Fallout: New Vegas",
+  "platform": "Windows 10 / 11 64-bit",
+  "outcome": "Partial",
+  "model": "Claude, Gemini, OpenAI GPT, Codex",
+  "repos": [
+   "https://github.com/DovaSinS/DovaSins-NewVegas"
+  ],
+  "other_links": [],
+  "added_at": "2026-11-30T07:01:25.990376+00:00",
+  "updated_at": "2026-11-30T07:01:25.990376+00:00"
+ },
+ {
+  "slug": "/p/hamtaro-ham-ham-heartbreak-83851263",
+  "title": "Documented Hamtaro: Ham-Ham Heartbreak randomizer research and memory mapping",
+  "target": "Hamtaro: Ham-Ham Heartbreak",
+  "platform": "GBA",
+  "outcome": "Works",
+  "model": "Meta Muse Spark 1.3",
+  "repos": [
+   "https://github.com/xaldin31/HamHamPelago-Notes"
+  ],
+  "other_links": [],
+  "added_at": "2026-11-30T06:31:29.19419+00:00",
+  "updated_at": "2026-11-30T06:31:29.19419+00:00"
+ },
+ {
+  "slug": "/p/pok-mon-stadium-2-7166b6ff",
+  "title": "Recompiled Pokémon Stadium 2 (N64) into a native New Nintendo 3DS port with Claude",
+  "target": "Pokémon Stadium 2",
+  "platform": "New Nintendo 3DS",
+  "outcome": "Works",
+  "model": "Claude",
+  "repos": [
+   "https://github.com/davzzzd/Stadium2-n3ds"
+  ],
+  "other_links": [],
+  "added_at": "2026-11-30T05:31:36.413427+00:00",
+  "updated_at": "2026-11-30T05:31:36.413427+00:00"
+ },
+ {
+  "slug": "/p/crazy-taxi-dreamcast-5021472c",
+  "title": "Rebuilt Crazy Taxi (Dreamcast) into C code with Claude",
+  "target": "Crazy Taxi (Dreamcast)",
+  "platform": "Dreamcast",
+  "outcome": "Works",
+  "model": "Claude",
+  "repos": [],
+  "other_links": [
+   "https://youtube.com/watch?v=dyJl3t4HluM"
+  ],
+  "added_at": "2026-11-30T05:30:59.024748+00:00",
+  "updated_at": "2026-11-30T05:30:59.024748+00:00"
+ },
+ {
+  "slug": "/p/scooby-doo-cd-rom-adventures-33b715da",
+  "title": "Rebuilt The Learning Company's Scooby-Doo CD-ROM adventures into a ScummVM engine",
+  "target": "Scooby-Doo CD-ROM adventures",
+  "platform": "Windows, macOS, Linux, Raspberry Pi, TV boxes",
+  "outcome": "Partial",
+  "model": "Claude",
+  "repos": [
+   "https://github.com/barefootbetters/terraglyph-engine"
+  ],
+  "other_links": [],
+  "added_at": "2026-11-30T05:01:20.031992+00:00",
+  "updated_at": "2026-11-30T05:01:20.031992+00:00"
+ },
+ {
+  "slug": "/p/hyrule-warriors-age-of-calamity-32f306fb",
+  "title": "Recompiled Hyrule Warriors: Age of Calamity (Switch) into a native PC port with Claude",
+  "target": "Hyrule Warriors: Age of Calamity",
+  "platform": "Windows, Linux, Steam Deck",
+  "outcome": "Works",
+  "model": "Claude",
+  "repos": [
+   "https://github.com/Azzulin/EXCUUUUSE-ME-PRINCESS-"
+  ],
+  "other_links": [],
+  "added_at": "2026-11-30T05:01:01.174719+00:00",
+  "updated_at": "2026-11-30T05:01:01.174719+00:00"
+ },
+ {
+  "slug": "/p/professor-layton-and-the-azran-legacy-32c0e6e1",
+  "title": "Recompiled Professor Layton and the Azran Legacy (3DS) into a native Windows port with AI assistance",
+  "target": "Professor Layton and the Azran Legacy",
+  "platform": "Windows 10/11 (x64)",
+  "outcome": "Partial",
+  "model": "DeepSeek V4.1-Flash, Claude",
+  "repos": [
+   "https://github.com/Mujaca/Professor-Layton-Azran-Recompilation"
+  ],
+  "other_links": [],
+  "added_at": "2026-11-30T04:31:38.175735+00:00",
+  "updated_at": "2026-11-30T04:31:38.175735+00:00"
+ },
+ {
+  "slug": "/p/taito-f3-system-2644cc82",
+  "title": "DanimanX/Taitof3Decomp decompiles Taito F3 arcade games using Ghidra and MAME",
+  "target": "Taito F3 System",
+  "platform": "Linux",
+  "outcome": "Partial",
+  "model": "Claude",
+  "repos": [
+   "https://github.com/DanimanX/Taitof3Decomp"
+  ],
+  "other_links": [],
+  "added_at": "2026-11-30T04:30:59.645223+00:00",
+  "updated_at": "2026-11-30T04:30:59.645223+00:00"
+ },
+ {
+  "slug": "/p/syphon-filter-3-usa-scus-94640-01fe4be6",
+  "title": "Recompiled Syphon Filter 3 (USA) into a native PC port with Claude",
+  "target": "Syphon Filter 3 (USA, SCUS-94640)",
+  "platform": "Windows",
+  "outcome": "Partial",
+  "model": "Claude",
+  "repos": [
+   "https://github.com/thypirate/syphon-filter-3-recomp"
+  ],
+  "other_links": [],
+  "added_at": "2026-11-30T03:30:57.840235+00:00",
+  "updated_at": "2026-11-30T03:30:57.840235+00:00"
+ },
+ {
+  "slug": "/p/luigi-s-mansion-2-hd-2657b040",
+  "title": "LM2 Recomp: Static recompilation of Luigi's Mansion 2 HD for Windows",
+  "target": "Luigi's Mansion 2 HD",
+  "platform": "Windows 10/11 (x86-64)",
+  "outcome": "Partial",
+  "model": "Claude",
+  "repos": [
+   "https://github.com/williamlavant7-dev/LM2-Recomp"
+  ],
+  "other_links": [
+   "https://x.com/i/status/2126955612240015447"
+  ],
+  "added_at": "2026-11-29T16:30:58.808861+00:00",
+  "updated_at": "2026-11-29T16:30:58.808861+00:00"
+ },
+ {
+  "slug": "/p/the-lord-of-the-rings-the-return-of-the-king-gamec-fb18e468",
+  "title": "Recompiled The Lord of the Rings: The Return of the King (GameCube) into a native port with LLMs",
+  "target": "The Lord of the Rings: The Return of the King (GameCube)",
+  "platform": "Host (SDL2/OpenGL), Switch (deko3d/libnx)",
+  "outcome": "Works",
+  "model": "",
+  "repos": [
+   "https://github.com/NiceneNerd/Reditus-Regis-NX"
+  ],
+  "other_links": [],
+  "added_at": "2026-11-29T13:01:32.501286+00:00",
+  "updated_at": "2026-11-29T13:01:32.501286+00:00"
+ },
+ {
+  "slug": "/p/banjo-tooie-f021e788",
+  "title": "Recompiled Banjo-Tooie (N64) for Nintendo 3DS with stereoscopic 3D",
+  "target": "Banjo-Tooie",
+  "platform": "Nintendo 3DS",
+  "outcome": "Research",
+  "model": "Claude",
+  "repos": [
+   "https://github.com/oneup03/Tooie3D"
+  ],
+  "other_links": [],
+  "added_at": "2026-11-29T13:01:14.492644+00:00",
+  "updated_at": "2026-11-29T13:01:14.492644+00:00"
+ },
+ {
+  "slug": "/p/moorhuhn-adventure-2-der-fluch-des-goldes-b5fb28ed",
+  "title": "Recompiled Moorhuhn Adventure 2: Der Fluch des Goldes into a native Linux engine",
+  "target": "Moorhuhn Adventure 2: Der Fluch des Goldes",
+  "platform": "Linux",
+  "outcome": "Works",
+  "model": "Claude",
+  "repos": [
+   "https://github.com/Mag1cByt3s/mha2-remastered"
+  ],
+  "other_links": [],
+  "added_at": "2026-11-29T12:01:10.692134+00:00",
+  "updated_at": "2026-11-29T12:01:10.692134+00:00"
+ },
+ {
+  "slug": "/p/xenoblade-chronicles-definitive-edition-b46e848c",
+  "title": "Recompiled Xenoblade Chronicles: Definitive Edition (Switch 2 Edition) into a native Windows PC port with Claude",
+  "target": "Xenoblade Chronicles: Definitive Edition",
+  "platform": "Windows 10 or 11 (x64)",
+  "outcome": "Works",
+  "model": "Claude",
+  "repos": [
+   "https://github.com/Duck912/xcde-ns2-recomp"
+  ],
+  "other_links": [],
+  "added_at": "2026-11-29T11:32:03.198145+00:00",
+  "updated_at": "2026-11-29T11:32:03.198145+00:00"
+ },
+ {
+  "slug": "/p/soulbringer-97f2c7b7",
+  "title": "Soulbringer Modern adds widescreen support and EAX audio to Soulbringer (2000) via a proxy DLL",
+  "target": "Soulbringer",
+  "platform": "Windows",
+  "outcome": "Partial",
+  "model": "Claude",
+  "repos": [
+   "https://github.com/Exo-MDR-CD2000/soulbringer-modern"
+  ],
+  "other_links": [],
+  "added_at": "2026-11-29T11:31:38.234604+00:00",
+  "updated_at": "2026-11-29T11:31:38.234604+00:00"
+ },
+ {
+  "slug": "/p/kirby-the-amazing-mirror-783f2f21",
+  "title": "Recompiled Kirby & The Amazing Mirror (GBA) into a native PC port with Claude",
+  "target": "Kirby & The Amazing Mirror",
+  "platform": "Windows, Linux, macOS",
+  "outcome": "Works",
+  "model": "Claude",
+  "repos": [
+   "https://github.com/OmegaElMegadivo/KAMO"
+  ],
+  "other_links": [],
+  "added_at": "2026-11-29T11:31:10.448039+00:00",
+  "updated_at": "2026-11-29T11:31:10.448039+00:00"
+ },
+ {
+  "slug": "/p/shinobido-way-of-the-ninja-sces-53931-46c17758",
+  "title": "Recompiled Shinobido: Way of the Ninja (PS2) into a native PC port with Claude",
+  "target": "Shinobido: Way of the Ninja (SCES-53931)",
+  "platform": "Windows (Linux and macOS support planned)",
+  "outcome": "Works",
+  "model": "Claude",
+  "repos": [
+   "https://github.com/TheBozos/Shinobido_WOTN_Recomp"
+  ],
+  "other_links": [],
+  "added_at": "2026-11-29T10:01:07.472127+00:00",
+  "updated_at": "2026-11-29T10:01:07.472127+00:00"
+ },
+ {
+  "slug": "/p/sonic-heroes-gamecube-ntsc-u-g9se8p-428f0703",
+  "title": "Recompiled Sonic Heroes (GameCube) into a native Windows port with Claude",
+  "target": "Sonic Heroes (GameCube NTSC-U G9SE8P)",
+  "platform": "Windows 10/11 (x86-64)",
+  "outcome": "Works",
+  "model": "Claude",
+  "repos": [
+   "https://github.com/projectarchangelrecomped/RecompHeroes"
+  ],
+  "other_links": [],
+  "added_at": "2026-11-29T09:31:42.368408+00:00",
+  "updated_at": "2026-11-29T09:31:42.368408+00:00"
+ },
+ {
+  "slug": "/p/crash-bandicoot-the-wrath-of-cortex-394a7715",
+  "title": "Ported Crash Bandicoot: The Wrath of Cortex to Nintendo Switch with Claude",
+  "target": "Crash Bandicoot: The Wrath of Cortex",
+  "platform": "Nintendo Switch",
+  "outcome": "Works",
+  "model": "Claude",
+  "repos": [
+   "https://github.com/Emanuele110706/crashwoc-nuworld-nx"
+  ],
+  "other_links": [],
+  "added_at": "2026-11-29T09:31:02.043791+00:00",
+  "updated_at": "2026-11-29T09:31:02.043791+00:00"
+ },
+ {
+  "slug": "/p/smashset-35045403",
+  "title": "Reimplemented SmashSet (2000-2003) as a cross-platform engine named SmashSet Forever",
+  "target": "SmashSet",
+  "platform": "Windows, Web, macOS",
+  "outcome": "Works",
+  "model": "Claude",
+  "repos": [
+   "https://github.com/VFansss/smashset-forever"
+  ],
+  "other_links": [],
+  "added_at": "2026-11-29T09:01:37.411076+00:00",
+  "updated_at": "2026-11-29T09:01:37.411076+00:00"
+ },
+ {
+  "slug": "/p/final-fantasy-viii-ps1-usa-slus-008-92-17773682",
+  "title": "Decompiled Final Fantasy VIII (PS1) using an automated agent loop with Claude",
+  "target": "Final Fantasy VIII (PS1, USA SLUS_008.92)",
+  "platform": "PlayStation 1",
+  "outcome": "Research",
+  "model": "Claude",
+  "repos": [
+   "https://github.com/jamescoward/ff8-decomp"
+  ],
+  "other_links": [],
+  "added_at": "2026-11-29T09:00:59.420565+00:00",
+  "updated_at": "2026-11-29T09:00:59.420565+00:00"
+ },
+ {
+  "slug": "/p/uncharted-golden-abyss-0c26109f",
+  "title": "Recompiled Uncharted: Golden Abyss (PS Vita) into a native iOS app",
+  "target": "Uncharted: Golden Abyss",
+  "platform": "iOS",
+  "outcome": "Works",
+  "model": "Claude",
+  "repos": [
+   "https://github.com/SSRplus/golden-abyss-ios"
+  ],
+  "other_links": [],
+  "added_at": "2026-11-29T08:31:01.116824+00:00",
+  "updated_at": "2026-11-29T08:31:01.116824+00:00"
+ },
+ {
+  "slug": "/p/xenosaga-trilogy-eb3e1e8c",
+  "title": "Recompiled Xenosaga Trilogy into a native Linux port with Claude",
+  "target": "Xenosaga Trilogy",
+  "platform": "Linux",
+  "outcome": "Partial",
+  "model": "Claude",
+  "repos": [
+   "https://github.com/xenosagaport/xenosaga-trilogy-port"
+  ],
+  "other_links": [],
+  "added_at": "2026-11-29T07:31:03.974538+00:00",
+  "updated_at": "2026-11-29T07:31:03.974538+00:00"
+ },
+ {
+  "slug": "/p/mega-man-battle-network-series-4f2a4078",
+  "title": "Decompiled Mega Man Battle Network 4 into a native PC and console port with Claude",
+  "target": "Mega Man Battle Network series",
+  "platform": "PC, Wii U, New 3DS",
+  "outcome": "Partial",
+  "model": "Claude",
+  "repos": [
+   "https://github.com/comaro-sudo/MMBN-Decomp"
+  ],
+  "other_links": [],
+  "added_at": "2026-11-29T06:30:45.270102+00:00",
+  "updated_at": "2026-11-29T06:30:45.270102+00:00"
+ },
+ {
+  "slug": "/p/duskonps3-3d9e24ff",
+  "title": "DeLuca92/DuskOnPS3 is an experimental native port of Twilight Princess to PlayStation 3",
+  "target": "DuskOnPS3",
+  "platform": "PlayStation 3",
+  "outcome": "Research",
+  "model": "Claude",
+  "repos": [
+   "https://github.com/DeLuca92/DuskOnPS3"
+  ],
+  "other_links": [],
+  "added_at": "2026-11-29T06:01:08.697719+00:00",
+  "updated_at": "2026-11-29T06:01:08.697719+00:00"
+ },
+ {
+  "slug": "/p/rittai-ninja-katsugeki-tenchu-2-slps-03040-3d46a5d6",
+  "title": "Fuuzetsu/tenchu-2-decomp is a work-in-progress matching decompilation of Rittai Ninja Katsugeki: Tenchu 2",
+  "target": "Rittai Ninja Katsugeki: Tenchu 2 (SLPS-03040)",
+  "platform": "PlayStation",
+  "outcome": "Research",
+  "model": "Codex",
+  "repos": [
+   "https://github.com/Fuuzetsu/tenchu-2-decomp"
+  ],
+  "other_links": [],
+  "added_at": "2026-11-29T06:00:49.823105+00:00",
+  "updated_at": "2026-11-29T06:00:49.823105+00:00"
+ },
+ {
+  "slug": "/p/revenant-1999-eed9a09b",
+  "title": "Revenant Asset Studio reverses assets from Revenant (1999)",
+  "target": "Revenant (1999)",
+  "platform": "Windows",
+  "outcome": "Works",
+  "model": "Claude, FLUX.1-kontext-dev",
+  "repos": [
+   "https://github.com/chrisdev1187/Revenant-Asset-Studio"
+  ],
+  "other_links": [],
+  "added_at": "2026-11-29T05:30:51.532971+00:00",
+  "updated_at": "2026-11-29T05:30:51.532971+00:00"
+ },
+ {
+  "slug": "/p/driver-san-francisco-a023f946",
+  "title": "Converted Forza Horizon and Forza Motorsport 4 cars into Driver: San Francisco with Claude",
+  "target": "Driver: San Francisco",
+  "platform": "Windows 10 or 11",
+  "outcome": "Works",
+  "model": "Claude",
+  "repos": [
+   "https://github.com/xob0t/driversf-forza"
+  ],
+  "other_links": [],
+  "added_at": "2026-11-29T05:00:58.432398+00:00",
+  "updated_at": "2026-11-29T05:00:58.432398+00:00"
+ },
+ {
+  "slug": "/p/victoria-3-5a8d436a",
+  "title": "Victoria3-Tools provides save file editing and game mechanics research utilities",
+  "target": "Victoria 3",
+  "platform": "Linux",
+  "outcome": "Works",
+  "model": "Claude",
+  "repos": [
+   "https://github.com/Lexa-B/Victoria3-Tools"
+  ],
+  "other_links": [],
+  "added_at": "2026-11-29T04:30:58.650242+00:00",
+  "updated_at": "2026-11-29T04:30:58.650242+00:00"
+ },
+ {
+  "slug": "/p/let-s-make-a-soccer-team-1b283b8a",
+  "title": "Reverse-engineered Let's Make a Soccer Team! (PS2) with Claude",
+  "target": "Let's Make a Soccer Team!",
+  "platform": "PlayStation 2",
+  "outcome": "Partial",
+  "model": "Claude",
+  "repos": [
+   "https://github.com/NexxusDrakoMultimedia/LMAST-Reverse"
+  ],
+  "other_links": [],
+  "added_at": "2026-11-29T04:30:52.074245+00:00",
+  "updated_at": "2026-11-29T04:30:52.074245+00:00"
+ },
+ {
+  "slug": "/p/fear-effect-b0b08ab4",
+  "title": "Recompiled Fear Effect (PS1) into a native Windows port with AI enhancements",
+  "target": "Fear Effect",
+  "platform": "Windows",
+  "outcome": "Works",
+  "model": "Claude",
+  "repos": [
+   "https://github.com/thiagofmedeiros/FearEffectRe"
+  ],
+  "other_links": [],
+  "added_at": "2026-11-29T03:30:52.288709+00:00",
+  "updated_at": "2026-11-29T03:30:52.288709+00:00"
+ },
+ {
+  "slug": "/p/x-men-origins-wolverine-uncaged-edition-82b4c1ae",
+  "title": "Recompiled X-Men Origins: Wolverine (Xbox 360) into a native Nintendo Switch port with Claude",
+  "target": "X-Men Origins: Wolverine – Uncaged Edition",
+  "platform": "Nintendo Switch",
+  "outcome": "Partial",
+  "model": "Claude",
+  "repos": [
+   "https://github.com/ramonDias07/XMOW-nx"
+  ],
+  "other_links": [],
+  "added_at": "2026-11-29T03:00:56.489691+00:00",
+  "updated_at": "2026-11-29T03:00:56.489691+00:00"
+ },
+ {
+  "slug": "/p/hocus-pocus-717328ec",
+  "title": "Lattice is an enhanced PC port of Hocus Pocus created with Claude",
+  "target": "Hocus Pocus",
+  "platform": "Windows",
+  "outcome": "Works",
+  "model": "Claude",
+  "repos": [
+   "https://github.com/PaulloDEC/lattice"
+  ],
+  "other_links": [],
+  "added_at": "2026-11-29T02:30:55.609988+00:00",
+  "updated_at": "2026-11-29T02:30:55.609988+00:00"
+ },
+ {
+  "slug": "/p/conker-s-bad-fur-day-n64-us-69147111",
+  "title": "Conker's Bad Fur Day (N64 US) 100% decompiled to byte-matching C",
+  "target": "Conker's Bad Fur Day (N64 US)",
+  "platform": "x86-64 Linux",
+  "outcome": "Works",
+  "model": "Claude",
+  "repos": [
+   "https://github.com/sholdee/conker-decomp"
+  ],
+  "other_links": [
+   "https://news.ycombinator.com/item?id=50661197"
+  ],
+  "added_at": "2026-11-29T02:30:50.985822+00:00",
+  "updated_at": "2026-11-29T02:30:50.985822+00:00"
+ },
+ {
+  "slug": "/p/carnage-heart-exa-npuh10188-03113a14",
+  "title": "Decompiled Carnage Heart EXA (PSP) and implemented a native PC port with Claude",
+  "target": "Carnage Heart EXA (NPUH10188)",
+  "platform": "PSP",
+  "outcome": "Partial",
+  "model": "Claude",
+  "repos": [
+   "https://github.com/ComfyShorts/Carnage-Heart-EXA-Decomp"
+  ],
+  "other_links": [],
+  "added_at": "2026-11-29T01:30:58.795894+00:00",
+  "updated_at": "2026-11-29T01:30:58.795894+00:00"
+ },
+ {
+  "slug": "/p/wacky-wheels-9e34fcc3",
+  "title": "Reverse-engineered Wacky Wheels (DOS) data formats and Skunny Kart relationship",
+  "target": "Wacky Wheels",
+  "platform": "DOS",
+  "outcome": "Works",
+  "model": "Claude",
+  "repos": [
+   "https://github.com/vs-sr-dev/pc-wackywheels-doc"
+  ],
+  "other_links": [],
+  "added_at": "2026-11-29T01:30:51.835685+00:00",
+  "updated_at": "2026-11-29T01:30:51.835685+00:00"
+ },
+ {
+  "slug": "/p/catz-dogz-and-oddballz-b1e6bea5",
+  "title": "Reimplemented Catz, Dogz, and Oddballz engines in C++17 as catzng",
+  "target": "Catz, Dogz, and Oddballz",
+  "platform": "Windows, Linux, macOS",
+  "outcome": "Partial",
+  "model": "Claude",
+  "repos": [
+   "https://github.com/sp00nznet/catzng"
+  ],
+  "other_links": [],
+  "added_at": "2026-11-29T01:00:57.463369+00:00",
+  "updated_at": "2026-11-29T01:00:57.463369+00:00"
+ },
+ {
+  "slug": "/p/xenosaga-episode-iii-also-sprach-zarathustra-5228ac77",
+  "title": "Xenosaga3PythonExtractor unpacks and modifies Xenosaga Episode III disc images",
+  "target": "Xenosaga Episode III — Also sprach Zarathustra",
+  "platform": "PS2",
+  "outcome": "Works",
+  "model": "Claude, ChatGPT",
+  "repos": [
+   "https://github.com/LinuxJessi/Xenosaga3PythonExtractor"
+  ],
+  "other_links": [],
+  "added_at": "2026-11-29T01:00:52.678635+00:00",
+  "updated_at": "2026-11-29T01:00:52.678635+00:00"
+ },
+ {
+  "slug": "/p/xenosaga-episode-ii-jenseits-von-gut-und-b-se-ps2-144e954a",
+  "title": "Xenosaga Episode II Python Extractor",
+  "target": "Xenosaga Episode II: Jenseits von Gut und Böse (PS2, USA, SLUS-20892 / SLUS-21133)",
+  "platform": "Windows, macOS, Linux",
+  "outcome": "Works",
+  "model": "Claude",
+  "repos": [
+   "https://github.com/LinuxJessi/Xenosaga2PythonExtractor"
+  ],
+  "other_links": [],
+  "added_at": "2026-11-29T01:00:46.474081+00:00",
+  "updated_at": "2026-11-29T01:00:46.474081+00:00"
+ },
+ {
+  "slug": "/p/tokyo-mirage-sessions-fe-encore-7966798c",
+  "title": "Tokyo Mirage Sessions #FE Encore recompiled into a native Windows port with Claude",
+  "target": "Tokyo Mirage Sessions #FE Encore",
+  "platform": "Windows 10/11, Linux",
+  "outcome": "Partial",
+  "model": "Claude",
+  "repos": [
+   "https://github.com/godofknife/TMSRecomp"
+  ],
+  "other_links": [
+   "https://x.com/i/status/2115206541045551503"
+  ],
+  "added_at": "2026-11-29T00:30:58.195778+00:00",
+  "updated_at": "2026-11-29T00:30:58.195778+00:00"
+ },
+ {
+  "slug": "/p/gran-turismo-psp-f70ff13a",
+  "title": "Recompiled Gran Turismo (PSP) into a native PC port with Claude",
+  "target": "Gran Turismo (PSP)",
+  "platform": "PC (Windows/Linux)",
+  "outcome": "Partial",
+  "model": "Claude, DeepSeek V4.1 Flash",
+  "repos": [
+   "https://github.com/amt911/gran-turismo-decomp"
+  ],
+  "other_links": [],
+  "added_at": "2026-11-29T00:30:52.472345+00:00",
+  "updated_at": "2026-11-29T00:30:52.472345+00:00"
+ },
+ {
+  "slug": "/p/pikmin-2-d2a72558",
+  "title": "Moonsprout ports Pikmin 2 to native PC using the projectPiki decompilation",
+  "target": "Pikmin 2",
+  "platform": "Linux, Windows, macOS",
+  "outcome": "Partial",
+  "model": "Claude",
+  "repos": [
+   "https://github.com/owallzz/moonsprout"
+  ],
+  "other_links": [],
+  "added_at": "2026-11-29T00:30:45.948729+00:00",
+  "updated_at": "2026-11-29T00:30:45.948729+00:00"
+ },
+ {
+  "slug": "/p/kingdom-hearts-ii-final-mix-slpm-666-75-938ff02e",
+  "title": "Decompiled Kingdom Hearts II Final Mix (PS2) into a matching C/C++ build with Claude",
+  "target": "Kingdom Hearts II Final Mix (SLPM_666.75)",
+  "platform": "x86_64 Linux",
+  "outcome": "Partial",
+  "model": "Claude",
+  "repos": [
+   "https://github.com/sh1ftmaker/kh2"
+  ],
+  "other_links": [],
+  "added_at": "2026-11-28T23:30:57.875046+00:00",
+  "updated_at": "2026-11-28T23:30:57.875046+00:00"
+ },
+ {
+  "slug": "/p/digimon-world-4-6f7227b6",
+  "title": "Recompiled Digimon World 4 (Xbox) into a native x86-64 program with Claude",
+  "target": "Digimon World 4",
+  "platform": "Linux, Windows",
+  "outcome": "Partial",
+  "model": "Claude",
+  "repos": [
+   "https://github.com/lorransouzaaguiar/Digimon-World-4-Recomp"
+  ],
+  "other_links": [],
+  "added_at": "2026-11-28T23:30:45.784881+00:00",
+  "updated_at": "2026-11-28T23:30:45.784881+00:00"
+ },
+ {
+  "slug": "/p/super-mario-rpg-nintendo-switch-2023-remake-602ea241",
+  "title": "Star Road Recomp creates a native Windows PC port of Super Mario RPG",
+  "target": "Super Mario RPG (Nintendo Switch, 2023 remake)",
+  "platform": "Windows",
+  "outcome": "Research",
+  "model": "Claude",
+  "repos": [
+   "https://github.com/finalpantasy/star-road-recomp"
+  ],
+  "other_links": [],
+  "added_at": "2026-11-28T23:01:01.738861+00:00",
+  "updated_at": "2026-11-28T23:01:01.738861+00:00"
+ },
+ {
+  "slug": "/p/whirl-tour-ps2-5f705be7",
+  "title": "Decompiled Whirl Tour (PS2) into C++ source code with Claude and Gemini",
+  "target": "Whirl Tour (PS2)",
+  "platform": "PS2",
+  "outcome": "Partial",
+  "model": "Claude, Gemini",
+  "repos": [
+   "https://github.com/ManoloEightBits/whirl-tour-ps2-decomp"
+  ],
+  "other_links": [],
+  "added_at": "2026-11-28T23:00:54.336075+00:00",
+  "updated_at": "2026-11-28T23:00:54.336075+00:00"
+ },
+ {
+  "slug": "/p/samurai-warriors-2-empires-ps2-2735137b",
+  "title": "Reversed Samurai Warriors 2: Empires (PS2) with Claude",
+  "target": "Samurai Warriors 2: Empires (PS2)",
+  "platform": "PlayStation 2",
+  "outcome": "Research",
+  "model": "Claude",
+  "repos": [
+   "https://github.com/LeLiamn/SW2EPC"
+  ],
+  "other_links": [],
+  "added_at": "2026-11-28T22:30:51.404258+00:00",
+  "updated_at": "2026-11-28T22:30:51.404258+00:00"
+ },
+ {
+  "slug": "/p/recettear-an-item-shop-s-tale-49abe480",
+  "title": "Reimplemented the Recettear Win32 engine in C as OpenRecet",
+  "target": "Recettear: An Item Shop's Tale",
+  "platform": "Windows",
+  "outcome": "Partial",
+  "model": "Claude",
+  "repos": [
+   "https://github.com/Francesco149/openrecet"
+  ],
+  "other_links": [],
+  "added_at": "2026-11-28T22:01:01.015456+00:00",
+  "updated_at": "2026-11-28T22:01:01.015456+00:00"
+ },
+ {
+  "slug": "/p/opensummoners-0db37929",
+  "title": "OpenSummoners reverse engineering and porting with Claude",
+  "target": "OpenSummoners",
+  "platform": "Windows, wine",
+  "outcome": "Works",
+  "model": "Claude",
+  "repos": [
+   "https://github.com/Francesco149/OpenSummoners"
+  ],
+  "other_links": [],
+  "added_at": "2026-11-28T22:00:46.60362+00:00",
+  "updated_at": "2026-11-28T22:00:46.60362+00:00"
+ },
+ {
+  "slug": "/p/the-legend-of-spyro-dawn-of-the-dragon-7902ded2",
+  "title": "Recompiled The Legend of Spyro: Dawn of the Dragon (Xbox 360) into a native PC port with Claude",
+  "target": "The Legend of Spyro: Dawn of the Dragon",
+  "platform": "Windows, Linux, Steam Deck",
+  "outcome": "Partial",
+  "model": "Claude",
+  "repos": [
+   "https://github.com/Minuteworld94/Dawn-of-the-dragon-recomp"
+  ],
+  "other_links": [],
+  "added_at": "2026-11-28T21:00:53.354336+00:00",
+  "updated_at": "2026-11-28T21:00:53.354336+00:00"
+ },
+ {
+  "slug": "/p/castlevania-nes-7850be6a",
+  "title": "Ported Castlevania (NES) to MSX turbo R using Z80/R800 assembly with Claude",
+  "target": "Castlevania (NES)",
+  "platform": "MSX turbo R",
+  "outcome": "Partial",
+  "model": "Claude",
+  "repos": [
+   "https://github.com/soviet9922/castlevania-port-nes-msx-turbor"
+  ],
+  "other_links": [],
+  "added_at": "2026-11-28T21:00:45.695654+00:00",
+  "updated_at": "2026-11-28T21:00:45.695654+00:00"
+ },
+ {
+  "slug": "/p/avatar-the-last-airbender-game-boy-advance-bqze-6f40ff76",
+  "title": "Recompiled Avatar: The Last Airbender (GBA) into a native PC port with Claude",
+  "target": "Avatar: The Last Airbender (Game Boy Advance, BQZE)",
+  "platform": "Windows 10/11",
+  "outcome": "Works",
+  "model": "Claude",
+  "repos": [
+   "https://github.com/PedroVitor-Dev/The_Last_Airbender_Recomp"
+  ],
+  "other_links": [],
+  "added_at": "2026-11-28T20:30:51.150458+00:00",
+  "updated_at": "2026-11-28T20:30:51.150458+00:00"
+ },
+ {
+  "slug": "/p/pok-mon-mystery-dungeon-explorers-of-sky-668b937e",
+  "title": "Recompiled Pokémon Mystery Dungeon: Explorers of Sky (NDS) into a native PC port with Claude",
+  "target": "Pokémon Mystery Dungeon: Explorers of Sky",
+  "platform": "Linux, Windows",
+  "outcome": "Partial",
+  "model": "Claude, Codex",
+  "repos": [
+   "https://github.com/AiODillen/SkyPC"
+  ],
+  "other_links": [],
+  "added_at": "2026-11-28T20:00:58.611893+00:00",
+  "updated_at": "2026-11-28T20:00:58.611893+00:00"
+ },
+ {
+  "slug": "/p/king-s-field-additional-i-and-ii-3bbafbdb",
+  "title": "Reversed King's Field Additional I and II (PSP) file formats and game engine structures with Claude",
+  "target": "King's Field Additional I and II",
+  "platform": "PSP",
+  "outcome": "Research",
+  "model": "Claude",
+  "repos": [
+   "https://github.com/shindakun/additional-1-and-2-translation-research"
+  ],
+  "other_links": [],
+  "added_at": "2026-11-28T20:00:47.857672+00:00",
+  "updated_at": "2026-11-28T20:00:47.857672+00:00"
+ },
+ {
+  "slug": "/p/motorstorm-apocalypse-394f75f4",
+  "title": "Recompiled MotorStorm: Apocalypse (PS3) into a native Windows port with ps3recomp",
+  "target": "MotorStorm: Apocalypse",
+  "platform": "Windows 10/11",
+  "outcome": "Works",
+  "model": "Claude",
+  "repos": [
+   "https://github.com/nynjardin/motorstorm-apocalypse-recomp"
+  ],
+  "other_links": [],
+  "added_at": "2026-11-28T19:31:04.510292+00:00",
+  "updated_at": "2026-11-28T19:31:04.510292+00:00"
+ },
+ {
+  "slug": "/p/mission-in-snowdriftland-339d6378",
+  "title": "Recompiled Mission in Snowdriftland into a native Rust port with Claude",
+  "target": "Mission in Snowdriftland",
+  "platform": "Linux, macOS, Windows",
+  "outcome": "Works",
+  "model": "Claude",
+  "repos": [
+   "https://github.com/carl0srmz/snowy"
+  ],
+  "other_links": [],
+  "added_at": "2026-11-28T19:30:59.141517+00:00",
+  "updated_at": "2026-11-28T19:30:59.141517+00:00"
+ },
+ {
+  "slug": "/p/carnage-heart-usa-scus-94604-2b9e1b58",
+  "title": "Recompiled Carnage Heart (USA) into a native PC port with Claude",
+  "target": "Carnage Heart (USA, SCUS-94604)",
+  "platform": "Linux, Windows, Android",
+  "outcome": "Works",
+  "model": "Claude",
+  "repos": [
+   "https://github.com/Hatdagger/Carnage-heart-recomp"
+  ],
+  "other_links": [],
+  "added_at": "2026-11-28T19:30:51.576349+00:00",
+  "updated_at": "2026-11-28T19:30:51.576349+00:00"
+ },
+ {
+  "slug": "/p/invizimals-0c3068a9",
+  "title": "YggdrasziI/invizimals-decomp is a work-in-progress matching decompilation of Invizimals for the PlayStation Portable.",
+  "target": "Invizimals",
+  "platform": "PlayStation Portable",
+  "outcome": "Research",
+  "model": "Claude",
+  "repos": [
+   "https://github.com/YggdrasziI/invizimals-decomp"
+  ],
+  "other_links": [],
+  "added_at": "2026-11-28T19:00:58.840404+00:00",
+  "updated_at": "2026-11-28T19:00:58.840404+00:00"
+ },
+ {
+  "slug": "/p/excite-truck-wii-c022f5f1",
+  "title": "Recompiled Excite Truck (Wii) into a native PC port with Claude",
+  "target": "Excite Truck (Wii)",
+  "platform": "Windows 10 or 11 (64-bit)",
+  "outcome": "Partial",
+  "model": "Claude",
+  "repos": [
+   "https://github.com/ablindingnight/nice-crash"
+  ],
+  "other_links": [],
+  "added_at": "2026-11-28T18:31:01.087642+00:00",
+  "updated_at": "2026-11-28T18:31:01.087642+00:00"
+ },
+ {
+  "slug": "/p/quarantine-1994-b4f02818",
+  "title": "Reverse-engineered Quarantine (1994) builds and Godot renderer prototype",
+  "target": "Quarantine (1994)",
+  "platform": "DOS, PlayStation, Sega Saturn, 3DO",
+  "outcome": "Research",
+  "model": "Claude",
+  "repos": [
+   "https://github.com/indieindie7/quarantine-decomp"
+  ],
+  "other_links": [],
+  "added_at": "2026-11-28T18:30:54.7028+00:00",
+  "updated_at": "2026-11-28T18:30:54.7028+00:00"
+ },
+ {
+  "slug": "/p/hyrule-warriors-age-of-imprisonment-6dc84795",
+  "title": "Recompiled Hyrule Warriors: Age of Imprisonment into a native PC port with Claude",
+  "target": "Hyrule Warriors: Age of Imprisonment",
+  "platform": "Windows x64, Linux x86-64",
+  "outcome": "Partial",
+  "model": "Claude",
+  "repos": [
+   "https://github.com/iCosiSenpai/age-of-decomp"
+  ],
+  "other_links": [],
+  "added_at": "2026-11-28T18:00:57.75727+00:00",
+  "updated_at": "2026-11-28T18:00:57.75727+00:00"
+ },
+ {
+  "slug": "/p/fire-emblem-radiant-dawn-036fed89",
+  "title": "Cenzo239/radiant-dawn-decomp provides a matching decompilation of Fire Emblem: Radiant Dawn for the Wii",
+  "target": "Fire Emblem: Radiant Dawn",
+  "platform": "Wii",
+  "outcome": "Research",
+  "model": "Claude",
+  "repos": [
+   "https://github.com/Cenzo239/radiant-dawn-decomp"
+  ],
+  "other_links": [],
+  "added_at": "2026-11-28T17:30:57.773951+00:00",
+  "updated_at": "2026-11-28T17:30:57.773951+00:00"
+ },
+ {
+  "slug": "/p/arms-02c84d61",
+  "title": "Recompiled ARMS (Nintendo Switch) into a native Windows x86-64 program with Claude",
+  "target": "ARMS",
+  "platform": "Windows 10/11 (x86-64)",
+  "outcome": "Works",
+  "model": "Claude",
+  "repos": [
+   "https://github.com/VirtuaQuest/Arms-Rearmed"
+  ],
+  "other_links": [],
+  "added_at": "2026-11-28T17:30:52.320265+00:00",
+  "updated_at": "2026-11-28T17:30:52.320265+00:00"
+ },
+ {
+  "slug": "/p/blitz-the-league-c38fc55d",
+  "title": "Recompiled Blitz: The League (Xbox 360) into a native PC port with Claude",
+  "target": "Blitz: The League",
+  "platform": "Windows x64, Linux x86-64",
+  "outcome": "Works",
+  "model": "Claude",
+  "repos": [
+   "https://github.com/nacholuver1/Blitz-TheLeague-Recomp"
+  ],
+  "other_links": [],
+  "added_at": "2026-11-28T17:01:02.020505+00:00",
+  "updated_at": "2026-11-28T17:01:02.020505+00:00"
+ },
+ {
+  "slug": "/p/otogi-2-immortal-warriors-a37c7103",
+  "title": "Recompiled Otogi 2: Immortal Warriors (Xbox) into a native Windows port with Aghostinbloom",
+  "target": "Otogi 2: Immortal Warriors",
+  "platform": "Windows 10 or 11, 64-bit",
+  "outcome": "Partial",
+  "model": "Claude",
+  "repos": [
+   "https://github.com/Aghostinbloom/otogi2-recomp"
+  ],
+  "other_links": [],
+  "added_at": "2026-11-28T17:00:47.568903+00:00",
+  "updated_at": "2026-11-28T17:00:47.568903+00:00"
+ },
+ {
+  "slug": "/p/san-francisco-rush-2049-781785eb",
+  "title": "Recompiled San Francisco Rush 2049 (N64) into a native PC port with Claude",
+  "target": "San Francisco Rush 2049",
+  "platform": "Windows, Linux, Web",
+  "outcome": "Works",
+  "model": "Claude",
+  "repos": [
+   "https://github.com/n64hub/rush-2049-recomp"
+  ],
+  "other_links": [],
+  "added_at": "2026-11-28T15:30:55.228298+00:00",
+  "updated_at": "2026-11-28T15:30:55.228298+00:00"
+ },
+ {
+  "slug": "/p/sudeki-6f85ef52",
+  "title": "Recompiled Sudeki (Xbox) into a native Linux executable with an autonomous engineering agent",
+  "target": "Sudeki",
+  "platform": "Linux",
+  "outcome": "Partial",
+  "model": "",
+  "repos": [
+   "https://github.com/gitabolism/sudeki-recomp"
+  ],
+  "other_links": [],
+  "added_at": "2026-11-28T15:30:47.167948+00:00",
+  "updated_at": "2026-11-28T15:30:47.167948+00:00"
+ },
+ {
+  "slug": "/p/blitz-the-league-ii-6bf8692a",
+  "title": "Recompiled Blitz: The League II (Xbox 360) into a native PC port with Claude",
+  "target": "Blitz: The League II",
+  "platform": "Windows x64, Linux x64",
+  "outcome": "Works",
+  "model": "Claude",
+  "repos": [
+   "https://github.com/nacholuver1/Blitz-TheLeague-II-Recomp"
+  ],
+  "other_links": [],
+  "added_at": "2026-11-28T15:00:53.733253+00:00",
+  "updated_at": "2026-11-28T15:00:53.733253+00:00"
+ },
+ {
+  "slug": "/p/crimson-skies-high-road-to-revenge-43d86252",
+  "title": "Recompiled Crimson Skies: High Road to Revenge (Xbox) into a native Windows port with Claude",
+  "target": "Crimson Skies: High Road to Revenge",
+  "platform": "Windows 10/11 x64",
+  "outcome": "Works",
+  "model": "Claude",
+  "repos": [
+   "https://github.com/nacholuver1/Crimson-Skies-High-Road-To-Revenge-Repo"
+  ],
+  "other_links": [],
+  "added_at": "2026-11-28T14:30:54.494259+00:00",
+  "updated_at": "2026-11-28T14:30:54.494259+00:00"
+ },
+ {
+  "slug": "/p/ridge-racer-7-1df50588",
+  "title": "Recompiled Ridge Racer 7 (PS3) into a native C++23 port with Claude",
+  "target": "Ridge Racer 7",
+  "platform": "Windows, Linux, macOS",
+  "outcome": "Research",
+  "model": "Claude",
+  "repos": [
+   "https://github.com/Qilin1066/RidgeRacer7--QilinRecomp"
+  ],
+  "other_links": [],
+  "added_at": "2026-11-28T13:30:57.475207+00:00",
+  "updated_at": "2026-11-28T13:30:57.475207+00:00"
+ },
+ {
+  "slug": "/p/batman-arkham-asylum-goty-mac-06545017",
+  "title": "Recompiled Batman: Arkham Asylum GOTY for Apple silicon with MathiasKowoll",
+  "target": "Batman: Arkham Asylum GOTY (Mac)",
+  "platform": "macOS (Apple silicon)",
+  "outcome": "Works",
+  "model": "Claude",
+  "repos": [
+   "https://github.com/MathiasKowoll/BMAA-Recomp"
+  ],
+  "other_links": [],
+  "added_at": "2026-11-28T13:30:47.367573+00:00",
+  "updated_at": "2026-11-28T13:30:47.367573+00:00"
+ },
+ {
+  "slug": "/p/grabbed-by-the-ghoulies-dec0779e",
+  "title": "Recompiled Grabbed by the Ghoulies (Xbox) into a native C++23 port with Claude",
+  "target": "Grabbed by the Ghoulies",
+  "platform": "Windows, Linux, macOS",
+  "outcome": "Partial",
+  "model": "Claude",
+  "repos": [
+   "https://github.com/Qilin1066/GBTGhoulies-QilinRecomp"
+  ],
+  "other_links": [],
+  "added_at": "2026-11-28T13:00:55.512411+00:00",
+  "updated_at": "2026-11-28T13:00:55.512411+00:00"
+ },
+ {
+  "slug": "/p/ben-10-protector-of-earth-d99e2928",
+  "title": "Recompiled Ben 10: Protector of Earth (PS2) into a native PC port with Claude",
+  "target": "Ben 10: Protector of Earth",
+  "platform": "Windows, Linux",
+  "outcome": "Partial",
+  "model": "Claude",
+  "repos": [
+   "https://github.com/zanettevini/ProtectorOfEarth-Recomp"
+  ],
+  "other_links": [],
+  "added_at": "2026-11-28T13:00:48.346364+00:00",
+  "updated_at": "2026-11-28T13:00:48.346364+00:00"
+ },
+ {
+  "slug": "/p/primal-rage-d96662b9",
+  "title": "Recompiled Primal Rage (Atari Games) into a native Windows and Linux port with Claude",
+  "target": "Primal Rage",
+  "platform": "Windows 10+, Linux (glibc 2.29+)",
+  "outcome": "Works",
+  "model": "Claude",
+  "repos": [
+   "https://github.com/thefixinhixon/RageRecomp"
+  ],
+  "other_links": [],
+  "added_at": "2026-11-28T12:31:00.819411+00:00",
+  "updated_at": "2026-11-28T12:31:00.819411+00:00"
+ },
+ {
+  "slug": "/p/punch-out-wii-c0180d07",
+  "title": "Recompiled Punch-Out!! (Wii) into a native C++23 port with Claude",
+  "target": "Punch-Out!! (Wii)",
+  "platform": "Windows, Linux, macOS (x86-64, ARM64)",
+  "outcome": "Partial",
+  "model": "Claude",
+  "repos": [
+   "https://github.com/Qilin1066/PunchOutWii-QilinRecomp"
+  ],
+  "other_links": [],
+  "added_at": "2026-11-28T12:30:54.193229+00:00",
+  "updated_at": "2026-11-28T12:30:54.193229+00:00"
+ },
+ {
+  "slug": "/p/ground-control-anthology-v1-0-1-1-a435a01a",
+  "title": "Reversed Ground Control pathfinding and implemented a movement mod with Claude",
+  "target": "Ground Control Anthology v1.0.1.1",
+  "platform": "Windows",
+  "outcome": "Works",
+  "model": "Claude",
+  "repos": [
+   "https://github.com/Zelkin1/ground-control-pathfinding"
+  ],
+  "other_links": [],
+  "added_at": "2026-11-28T12:00:48.091131+00:00",
+  "updated_at": "2026-11-28T12:00:48.091131+00:00"
+ },
+ {
+  "slug": "/p/beat-the-beat-rhythm-paradise-630628e1",
+  "title": "Recompiled Beat the Beat: Rhythm Paradise (Wii) into a native C++23 port with Claude",
+  "target": "Beat the Beat: Rhythm Paradise",
+  "platform": "Windows, Linux, macOS",
+  "outcome": "Partial",
+  "model": "Claude",
+  "repos": [
+   "https://github.com/Qilin1066/BeatTheBeat-QilinRecomp"
+  ],
+  "other_links": [],
+  "added_at": "2026-11-28T11:30:47.761422+00:00",
+  "updated_at": "2026-11-28T11:30:47.761422+00:00"
+ },
+ {
+  "slug": "/p/toy-commander-422605f3",
+  "title": "Toy Commander (Dreamcast) static recompilation project with Claude",
+  "target": "Toy Commander",
+  "platform": "Windows, Linux, macOS",
+  "outcome": "Research",
+  "model": "Claude",
+  "repos": [
+   "https://github.com/Qilin1066/ToyCommander-QilinRecomp"
+  ],
+  "other_links": [],
+  "added_at": "2026-11-28T10:46:02.750898+00:00",
+  "updated_at": "2026-11-28T10:46:02.750898+00:00"
+ },
+ {
+  "slug": "/p/combat-mission-shock-force-2-17a690a9",
+  "title": "Statically recompiled Combat Mission: Shock Force 2 into a native Rust application with Claude",
+  "target": "Combat Mission: Shock Force 2",
+  "platform": "Windows",
+  "outcome": "Works",
+  "model": "Claude, Codex",
+  "repos": [
+   "https://github.com/Jandro22/CombatMissionNewDawn"
+  ],
+  "other_links": [],
+  "added_at": "2026-11-28T10:31:00.613989+00:00",
+  "updated_at": "2026-11-28T10:31:00.613989+00:00"
+ },
+ {
+  "slug": "/p/destruction-derby-64-0bb08a89",
+  "title": "Recompiled Destruction Derby 64 into a native Android port with Claude",
+  "target": "Destruction Derby 64",
+  "platform": "Android",
+  "outcome": "Works",
+  "model": "Claude",
+  "repos": [
+   "https://github.com/dedecidao/Wrecked-Metal"
+  ],
+  "other_links": [],
+  "added_at": "2026-11-28T10:30:47.82763+00:00",
+  "updated_at": "2026-11-28T10:30:47.82763+00:00"
+ },
+ {
+  "slug": "/p/game-boy-roms-13d030c8",
+  "title": "Recompiling Game Boy games for the Sega Master System using AI",
+  "target": "Game Boy ROMs",
+  "platform": "Sega Master System",
+  "outcome": "Partial",
+  "model": "DeepSeek V4.1 Flash, Claude",
+  "repos": [],
+  "other_links": [
+   "https://dmcmillan.co.uk/blog/recompiling-game-boy-games-for-the-sega-master-system",
+   "https://news.ycombinator.com/item?id=50588718"
+  ],
+  "added_at": "2026-11-27T04:01:42.672195+00:00",
+  "updated_at": "2026-11-27T04:01:42.672195+00:00"
+ },
+ {
+  "slug": "/p/star-fox-adventures-575b9ab9",
+  "title": "Ported Star Fox Adventures to Nintendo Switch as SFA-NX with Claude",
+  "target": "Star Fox Adventures",
+  "platform": "Nintendo Switch",
+  "outcome": "Works",
+  "model": "Claude",
+  "repos": [
+   "https://github.com/digdat0/sfa-nx"
+  ],
+  "other_links": [],
+  "added_at": "2026-11-26T04:31:46.063196+00:00",
+  "updated_at": "2026-11-26T04:31:46.063196+00:00"
+ },
+ {
+  "slug": "/p/nocturne-1999-4718e50f",
+  "title": "Recompiled Nocturne (1999) into a native x64 executable with pcrecomp",
+  "target": "Nocturne (1999)",
+  "platform": "Windows 11",
+  "outcome": "Partial",
+  "model": "Claude",
+  "repos": [
+   "https://github.com/sp00nznet/nocturne"
+  ],
+  "other_links": [],
+  "added_at": "2026-11-25T16:31:39.776714+00:00",
+  "updated_at": "2026-11-25T16:31:39.776714+00:00"
+ },
+ {
+  "slug": "/p/fury3-0dd0fd75",
+  "title": "Recompiled Fury3 (1995) into a native PC port with Claude",
+  "target": "Fury3",
+  "platform": "Windows, Linux, Raspberry Pi",
+  "outcome": "Works",
+  "model": "Claude",
+  "repos": [
+   "https://github.com/sp00nznet/fury3"
+  ],
+  "other_links": [],
+  "added_at": "2026-11-25T16:31:13.38936+00:00",
+  "updated_at": "2026-11-25T16:31:13.38936+00:00"
+ },
+ {
+  "slug": "/p/hellcats-over-the-pacific-f522b0b5",
+  "title": "Hellcats Over The Pacific: Matyo rebuilds a 1991 Macintosh flight game with Claude and Godot",
+  "target": "Hellcats Over The Pacific",
+  "platform": "Macintosh (original), Web, Android, iOS",
+  "outcome": "Partial",
+  "model": "Claude",
+  "repos": [],
+  "other_links": [
+   "https://x.com/i/status/2125118617742094763"
+  ],
+  "added_at": "2026-11-24T08:31:21.006229+00:00",
+  "updated_at": "2026-11-24T08:31:21.006229+00:00"
+ },
+ {
+  "slug": "/p/warning-forever-fbf25cb8",
+  "title": "Recompiled Warning Forever (2005) into a native Rust port with Claude",
+  "target": "Warning Forever",
+  "platform": "Windows, Linux, Android, Web",
+  "outcome": "Works",
+  "model": "Claude",
+  "repos": [
+   "https://github.com/okeBUDDY/wf-plus"
+  ],
+  "other_links": [],
+  "added_at": "2026-11-24T08:01:26.802385+00:00",
+  "updated_at": "2026-11-24T08:01:26.802385+00:00"
+ },
+ {
+  "slug": "/p/scooby-doo-mystery-mayhem-5792eddf",
+  "title": "Recompiled Scooby-Doo! Mystery Mayhem (Xbox) into a native Windows x64 port with Claude",
+  "target": "Scooby-Doo! Mystery Mayhem",
+  "platform": "Windows x64",
+  "outcome": "Partial",
+  "model": "Claude",
+  "repos": [
+   "https://github.com/timftw21/scoobymm-recompilation"
+  ],
+  "other_links": [],
+  "added_at": "2026-11-24T05:01:42.115752+00:00",
+  "updated_at": "2026-11-24T05:01:42.115752+00:00"
+ },
+ {
+  "slug": "/p/punch-out-wii-f53c3e91",
+  "title": "Recompiled Punch-Out!! (Wii) into a native C++23 port with QilinRecomp",
+  "target": "Punch-Out!! (Wii)",
+  "platform": "Windows, Linux, macOS (x86-64, ARM64)",
+  "outcome": "Partial",
+  "model": "Claude",
+  "repos": [
+   "https://github.com/Qilin1066/PunchOutWii--QilinRecomp"
+  ],
+  "other_links": [],
+  "added_at": "2026-11-22T08:01:26.887558+00:00",
+  "updated_at": "2026-11-22T08:01:26.887558+00:00"
+ },
+ {
+  "slug": "/p/metal-gear-solid-the-twin-snakes-dc894427",
+  "title": "Recompiled Metal Gear Solid: The Twin Snakes (GameCube) for Nintendo Switch with MGSTTS-nx",
+  "target": "Metal Gear Solid: The Twin Snakes",
+  "platform": "Nintendo Switch",
+  "outcome": "Research",
+  "model": "Claude",
+  "repos": [
+   "https://github.com/ramonDias07/MGSTTS-nx"
+  ],
+  "other_links": [],
+  "added_at": "2026-11-22T07:01:21.328719+00:00",
+  "updated_at": "2026-11-22T07:01:21.328719+00:00"
+ },
+ {
+  "slug": "/p/excitebike-64-859d1f4a",
+  "title": "Recompiled Excitebike 64 (N64) into a native PC port with Claude",
+  "target": "Excitebike 64",
+  "platform": "Windows, Linux, Web",
+  "outcome": "Works",
+  "model": "Claude",
+  "repos": [
+   "https://github.com/n64hub/excitebike-64-recomp"
+  ],
+  "other_links": [],
+  "added_at": "2026-11-22T06:01:21.280163+00:00",
+  "updated_at": "2026-11-22T06:01:21.280163+00:00"
+ },
+ {
+  "slug": "/p/zone-of-the-enders-slus-20148-59ca5c65",
+  "title": "Recompiled Zone of the Enders (PS2) into a native PC port with Claude",
+  "target": "Zone of the Enders (SLUS-20148)",
+  "platform": "Windows 10/11, Linux (x86-64, glibc 2.35+)",
+  "outcome": "Works",
+  "model": "Claude",
+  "repos": [
+   "https://github.com/almost-drowned-rat/ZoneOfTheEnders-Recompiled"
+  ],
+  "other_links": [],
+  "added_at": "2026-11-22T05:31:24.330216+00:00",
+  "updated_at": "2026-11-22T05:31:24.330216+00:00"
+ },
+ {
+  "slug": "/p/pok-park-2-wonders-beyond-598d2470",
+  "title": "Recompiled PokéPark 2: Wonders Beyond (Wii) into a native Windows port with Claude",
+  "target": "PokéPark 2: Wonders Beyond",
+  "platform": "Windows 10/11 64-bit",
+  "outcome": "Partial",
+  "model": "Claude",
+  "repos": [
+   "https://github.com/Dvrkie13/Wonderpark"
+  ],
+  "other_links": [],
+  "added_at": "2026-11-22T05:30:58.086788+00:00",
+  "updated_at": "2026-11-22T05:30:58.086788+00:00"
+ },
+ {
+  "slug": "/p/grabbed-by-the-ghoulies-42da4af3",
+  "title": "Recompiled Grabbed by the Ghoulies (Xbox) into a native C++23 port with Claude",
+  "target": "Grabbed by the Ghoulies",
+  "platform": "Windows, Linux, macOS",
+  "outcome": "Partial",
+  "model": "Claude",
+  "repos": [
+   "https://github.com/Qilin1066/GBTGhoulies--QilinRecomp"
+  ],
+  "other_links": [],
+  "added_at": "2026-11-22T05:01:06.622533+00:00",
+  "updated_at": "2026-11-22T05:01:06.622533+00:00"
+ },
+ {
+  "slug": "/p/breath-of-fire-iv-slus-01324-3d4518ab",
+  "title": "Recompiled Breath of Fire IV (PS1) into a native PC port with Claude",
+  "target": "Breath of Fire IV (SLUS-01324)",
+  "platform": "Linux (x86-64)",
+  "outcome": "Works",
+  "model": "Claude",
+  "repos": [
+   "https://github.com/plaught-armor/bof4-recomp"
+  ],
+  "other_links": [],
+  "added_at": "2026-11-22T04:31:37.618481+00:00",
+  "updated_at": "2026-11-22T04:31:37.618481+00:00"
+ },
+ {
+  "slug": "/p/sonic-colors-wii-2050f05f",
+  "title": "SonicColorsRecomp static recompilation of Sonic Colors (Wii) for Linux and Windows",
+  "target": "Sonic Colors (Wii)",
+  "platform": "Linux, Windows",
+  "outcome": "Partial",
+  "model": "",
+  "repos": [
+   "https://github.com/VoltTMC/SonicColorsRecomp"
+  ],
+  "other_links": [],
+  "added_at": "2026-11-22T04:01:35.106907+00:00",
+  "updated_at": "2026-11-22T04:01:35.106907+00:00"
+ },
+ {
+  "slug": "/p/digimon-world-digimon-world-2-digimon-world-3-2003-1fc7abaa",
+  "title": "Recompiled Digimon World 1, 2, and 3 into native PC ports with Claude",
+  "target": "Digimon World, Digimon World 2, Digimon World 3 / 2003",
+  "platform": "Windows 10/11, Linux, macOS 11+",
+  "outcome": "Works",
+  "model": "Claude",
+  "repos": [
+   "https://github.com/Jack-The-Gamer/DigimonWorldsReCompiled"
+  ],
+  "other_links": [],
+  "added_at": "2026-11-22T04:01:09.218103+00:00",
+  "updated_at": "2026-11-22T04:01:09.218103+00:00"
+ },
+ {
+  "slug": "/p/berserk-millennium-falcon-hen-seima-senki-no-sh-1e2c867a",
+  "title": "Recompiled Berserk – Millennium Falcon Hen: Seima Senki no Shō (PS2) into a native Linux port with Claude",
+  "target": "Berserk – Millennium Falcon Hen: Seima Senki no Shō",
+  "platform": "Linux",
+  "outcome": "Partial",
+  "model": "Claude",
+  "repos": [
+   "https://github.com/plaught-armor/berserk-recomp"
+  ],
+  "other_links": [],
+  "added_at": "2026-11-22T03:31:43.752326+00:00",
+  "updated_at": "2026-11-22T03:31:43.752326+00:00"
+ },
+ {
+  "slug": "/p/operation-carnage-1996-dos-16242770",
+  "title": "Recompiled Operation Carnage (DOS) into a native PC and Android port with Claude",
+  "target": "Operation Carnage (1996, DOS)",
+  "platform": "Windows, Linux, Android",
+  "outcome": "Works",
+  "model": "Claude",
+  "repos": [
+   "https://github.com/wootbeer/opcarnagedecomp"
+  ],
+  "other_links": [],
+  "added_at": "2026-11-22T03:31:21.322539+00:00",
+  "updated_at": "2026-11-22T03:31:21.322539+00:00"
+ },
+ {
+  "slug": "/p/vampire-the-masquerade-bloodlines-d47d300d",
+  "title": "Vampire: The Masquerade – Bloodlines decompilation project uses AI agents",
+  "target": "Vampire: The Masquerade – Bloodlines",
+  "platform": "PC",
+  "outcome": "Research",
+  "model": "",
+  "repos": [],
+  "other_links": [
+   "https://x.com/i/status/2124158316322426946"
+  ],
+  "added_at": "2026-11-21T20:31:26.696556+00:00",
+  "updated_at": "2026-11-21T20:31:26.696556+00:00"
+ },
+ {
   "slug": "/p/wangan-midnight-maximum-tune-3dx-plus-native-port-claude",
   "title": "Ported Wangan Midnight Maximum Tune 3DX+ to PC, Android and Raspberry Pi with Claude",
   "target": "Wangan Midnight Maximum Tune 3DX+ (arcade)",
@@ -12,6 +1687,20 @@
   "other_links": [],
   "added_at": "2026-11-21T15:50:58.07081+00:00",
   "updated_at": "2026-11-21T15:50:58.07081+00:00"
+ },
+ {
+  "slug": "/p/xenogears-playstation-us-and-japan-a-matching-decompilation-91ff",
+  "title": "A matching decompilation of Xenogears for PlayStation",
+  "target": "Xenogears (PlayStation, US and Japan)",
+  "platform": "PlayStation (PS1)",
+  "outcome": "Partial",
+  "model": "Claude Opus 5.5",
+  "repos": [
+   "https://github.com/EtherAura/xenogears"
+  ],
+  "other_links": [],
+  "added_at": "2026-11-20T23:59:56.228485+00:00",
+  "updated_at": "2026-11-20T23:59:56.228485+00:00"
  },
  {
   "slug": "/p/iron-brigade-xbox-360-recompilation-claude",
@@ -1545,7 +3234,7 @@
   "target": "Monster Hunter Freedom Unite (PSP)",
   "platform": "PlayStation Portable",
   "outcome": "Partial",
-  "model": "AI model (unnamed)",
+  "model": "",
   "repos": [
    "https://github.com/YggdrasziI/mhfu-decomp"
   ],
@@ -1643,7 +3332,7 @@
   "target": "Neon Genesis Evangelion (N64, 1999)",
   "platform": "Nintendo 64 to native Windows",
   "outcome": "Partial",
-  "model": "AI model (unnamed)",
+  "model": "",
   "repos": [
    "https://github.com/evaa-01/adam"
   ],
@@ -1741,7 +3430,7 @@
   "target": "Beach Spikers: Virtua Beach Volleyball (GameCube)",
   "platform": "GameCube to Linux",
   "outcome": "Partial",
-  "model": "AI model (unnamed)",
+  "model": "",
   "repos": [
    "https://github.com/kobayashi90/beach_recomp"
   ],
@@ -1957,7 +3646,7 @@
   ],
   "other_links": [],
   "added_at": "2026-11-16T10:34:50.57079+00:00",
-  "updated_at": "2026-11-22T20:35:38.480293+00:00"
+  "updated_at": "2026-11-16T10:34:50.57079+00:00"
  },
  {
   "slug": "/p/tetris-game-boy-static-recomp-claude",
@@ -3143,7 +4832,7 @@
   "target": "Forza Motorsport 4",
   "platform": "Windows 10+ x64",
   "outcome": "Partial",
-  "model": "AI-assisted",
+  "model": "",
   "repos": [
    "https://github.com/i2kiselev/fm4-static-recomp"
   ],
@@ -3411,7 +5100,7 @@
   "target": "The Incredibles (GameCube)",
   "platform": "GameCube",
   "outcome": "Partial",
-  "model": "LLM",
+  "model": "",
   "repos": [
    "https://github.com/seilc/incredibles"
   ],
@@ -3467,7 +5156,7 @@
   "slug": "/p/mario-party-engine-d84c3af6",
   "title": "Recompiled Mario Party engine for N64 games with Claude",
   "target": "Mario Party engine",
-  "platform": "N64",
+  "platform": "N64 (via static recompilation)",
   "outcome": "Works",
   "model": "Claude",
   "repos": [
@@ -3489,7 +5178,7 @@
   ],
   "other_links": [],
   "added_at": "2026-11-02T01:31:00.230512+00:00",
-  "updated_at": "2026-11-02T01:31:00.230512+00:00"
+  "updated_at": "2026-11-13T05:22:23.701084+00:00"
  },
  {
   "slug": "/p/donkey-kong-64-ae89904e",
@@ -3620,22 +5309,6 @@
   "updated_at": "2026-11-01T10:31:37.955336+00:00"
  },
  {
-  "slug": "/p/sonic-adventure-japanese-release-hdr-0001-version-b6e7578d",
-  "title": "Japanese Sonic Adventure: Claude/Codex-assisted Dreamcast matching decompilation and GCC port",
-  "target": "Sonic Adventure (Japanese release, HDR-0001, version 1.007)",
-  "platform": "Dreamcast (target), x86-64 Linux (build)",
-  "outcome": "Works",
-  "model": "Claude, Codex",
-  "repos": [
-   "https://github.com/reshaped/sonic-adventure"
-  ],
-  "other_links": [
-   "https://x.com/i/status/2116618684773158965"
-  ],
-  "added_at": "2026-11-01T09:31:02.247476+00:00",
-  "updated_at": "2026-11-01T09:31:02.247476+00:00"
- },
- {
   "slug": "/p/stunt-car-racer-1989-f4d76437",
   "title": "Scientific Brad reverses Stunt Car Racer (Amiga) using Ghidra and Gemini",
   "target": "Stunt Car Racer (1989)",
@@ -3713,7 +5386,7 @@
   "target": "Dead as Disco",
   "platform": "Windows 11",
   "outcome": "Works",
-  "model": "Large Language Model",
+  "model": "",
   "repos": [
    "https://github.com/sudravirodhin/dadtool-importer"
   ],
@@ -3795,8 +5468,8 @@
   "slug": "/p/naruto-shippuden-ultimate-ninja-5-5acc7f27",
   "title": "Recompiled Naruto Shippuden: Ultimate Ninja 5 (PS2) into a native port for Nintendo Switch and macOS with Claude",
   "target": "Naruto Shippuden: Ultimate Ninja 5",
-  "platform": "Nintendo Switch, macOS, Windows",
-  "outcome": "Partial",
+  "platform": "Nintendo Switch, macOS",
+  "outcome": "Research",
   "model": "Claude",
   "repos": [
    "https://github.com/Anaphygon/un5-nx"
@@ -3834,24 +5507,10 @@
   "updated_at": "2026-10-31T13:31:03.5625+00:00"
  },
  {
-  "slug": "/p/zuma-xbox-360-xbla-0c8ba302",
-  "title": "Recompiled Zuma (Xbox 360) into a native PC port with Claude",
-  "target": "Zuma (Xbox 360 XBLA)",
-  "platform": "Windows",
-  "outcome": "Partial",
-  "model": "Claude",
-  "repos": [
-   "https://github.com/springah/zuma_recomp"
-  ],
-  "other_links": [],
-  "added_at": "2026-10-31T13:00:59.712272+00:00",
-  "updated_at": "2026-10-31T13:00:59.712272+00:00"
- },
- {
   "slug": "/p/mega-man-3-nes-b215680f",
   "title": "Static recompilation of Mega Man 3 (NES) to native PC with NESRecomp",
   "target": "Mega Man 3 (NES)",
-  "platform": "Windows, Linux, macOS",
+  "platform": "Windows",
   "outcome": "Partial",
   "model": "Claude",
   "repos": [
@@ -3862,25 +5521,11 @@
   "updated_at": "2026-10-31T12:01:01.29922+00:00"
  },
  {
-  "slug": "/p/mega-man-x-9e101825",
-  "title": "Recompiled Mega Man X (SNES) into a native PC port with Claude",
-  "target": "Mega Man X",
-  "platform": "Windows, Linux",
-  "outcome": "Works",
-  "model": "Claude",
-  "repos": [
-   "https://github.com/mstan/MegaManXSNESRecomp"
-  ],
-  "other_links": [],
-  "added_at": "2026-10-31T11:31:03.153097+00:00",
-  "updated_at": "2026-10-31T11:31:03.153097+00:00"
- },
- {
   "slug": "/p/mega-man-zero-8bd4fd36",
   "title": "Recompiled Mega Man Zero (GBA) into a native PC port with Claude",
   "target": "Mega Man Zero",
   "platform": "Windows x64",
-  "outcome": "Works",
+  "outcome": "Partial",
   "model": "Claude",
   "repos": [
    "https://github.com/mstan/MegaManZeroRecomp"
@@ -3894,7 +5539,7 @@
   "title": "MegaManX5Recomp enables experimental co-op play for Mega Man X5 on PC",
   "target": "Mega Man X5 (USA, SLUS-01334)",
   "platform": "Windows",
-  "outcome": "Research",
+  "outcome": "Works",
   "model": "",
   "repos": [
    "https://github.com/mstan/MegaManX5Recomp"
@@ -3923,7 +5568,7 @@
   "target": "Tank Blaster",
   "platform": "Windows, Linux, Android, Web",
   "outcome": "Works",
-  "model": "unspecified modern AI tools",
+  "model": "",
   "repos": [],
   "other_links": [
    "https://tankblaster.de"
@@ -3975,11 +5620,11 @@
  },
  {
   "slug": "/p/portal-2-c353c1c2",
-  "title": "Statically recompiled Portal 2 for Apple silicon using AI coding agents",
+  "title": "Statically recompiled Portal 2, Half-Life 2 and Portal for Apple silicon using AI coding agents",
   "target": "Portal 2",
-  "platform": "macOS, iOS",
+  "platform": "macOS 13+, iOS 17+",
   "outcome": "Works",
-  "model": "Claude Opus 5.5, Codex",
+  "model": "Claude",
   "repos": [
    "https://github.com/kanapitsas/portal2-recomp"
   ],
@@ -4002,22 +5647,6 @@
   "other_links": [],
   "added_at": "2026-10-31T00:01:07.742016+00:00",
   "updated_at": "2026-10-31T00:01:07.742016+00:00"
- },
- {
-  "slug": "/p/playstation-2-8774c07e",
-  "title": "ps2-native-recomp: static recompiler that turns PS2 discs into native Windows/Linux executables",
-  "target": "PlayStation 2",
-  "platform": "Windows, Linux",
-  "outcome": "Partial",
-  "model": "Claude",
-  "repos": [
-   "https://github.com/exoteric33/ps2-native-recomp"
-  ],
-  "other_links": [
-   "https://reddit.com/r/emulation/comments/1xidjip/ps2nativerecomp_static_recompiler_that_turns_ps2"
-  ],
-  "added_at": "2026-10-30T21:01:01.107152+00:00",
-  "updated_at": "2026-10-30T21:01:01.107152+00:00"
  },
  {
   "slug": "/p/sublogic-flight-simulator-ii-commodore-64-71c9fac6",
@@ -4206,8 +5835,8 @@
   "slug": "/p/demon-s-souls-ps3-ed774e28",
   "title": "Recompiled Demon's Souls (PS3) into a native PC port",
   "target": "Demon's Souls (PS3)",
-  "platform": "Windows 10/11 (64-bit), Linux (x86-64)",
-  "outcome": "Works",
+  "platform": "Windows 10/11 (64-bit), Linux (x86-64), macOS (Apple Silicon)",
+  "outcome": "Partial",
   "model": "Claude",
   "repos": [
    "https://github.com/JonathanDC64/DemonsSoulsRecomp"
@@ -4316,11 +5945,11 @@
  },
  {
   "slug": "/p/conker-live-reloaded-42e46528",
-  "title": "Live & Recompiled",
+  "title": "Recompiled Conker: Live & Reloaded into a native PC port with LLM-generated code",
   "target": "Conker: Live & Reloaded",
   "platform": "Linux, Windows",
   "outcome": "Works",
-  "model": "LLM",
+  "model": "",
   "repos": [
    "https://github.com/giacomozama/live-and-recompiled"
   ],
@@ -4372,7 +6001,7 @@
  },
  {
   "slug": "/p/street-fighter-the-movie-snes-port-f4b8b4ff",
-  "title": "Street Fighter the Movie toward SNES: Old Man Rukus credits AI/Ghidra symbol naming",
+  "title": "Old Man Rukus ports Street Fighter the Movie to SNES using Ghidra and AI",
   "target": "Street Fighter the Movie (SNES port)",
   "platform": "SNES",
   "outcome": "Research",
@@ -4422,8 +6051,8 @@
   "title": "Paleblood: A Functional Decompilation of Bloodborne",
   "target": "Bloodborne (CUSA03173)",
   "platform": "Linux",
-  "outcome": "Research",
-  "model": "Claude",
+  "outcome": "Partial",
+  "model": "Codex, Claude",
   "repos": [
    "https://github.com/Yharnam-Hunters/Paleblood"
   ],
@@ -4517,9 +6146,9 @@
  },
  {
   "slug": "/p/fun-tracks-1997-11d16e8a",
-  "title": "Fun Tracks Recompiled",
+  "title": "Recompiled Fun Tracks (1997) into a native PC and Android port",
   "target": "Fun Tracks (1997)",
-  "platform": "Windows 10/11 (64-bit), Android 10+ (64-bit ARM)",
+  "platform": "Windows 64-bit, Android, Linux",
   "outcome": "Partial",
   "model": "Codex, Claude",
   "repos": [
@@ -4544,20 +6173,6 @@
   "updated_at": "2026-10-28T04:31:01.055929+00:00"
  },
  {
-  "slug": "/p/driver-pc-1999-6aa08174",
-  "title": "Driver (1999) Decompilation and C Port",
-  "target": "Driver (PC, 1999)",
-  "platform": "Linux, macOS",
-  "outcome": "Works",
-  "model": "",
-  "repos": [
-   "https://github.com/r331/driver"
-  ],
-  "other_links": [],
-  "added_at": "2026-10-27T20:01:14.418741+00:00",
-  "updated_at": "2026-10-27T20:01:14.418741+00:00"
- },
- {
   "slug": "/p/sierra-sci-engine-games-b778c48e",
   "title": "Sierra Softlock Analyzer",
   "target": "Sierra SCI engine games",
@@ -4577,7 +6192,7 @@
   "target": "Project I.G.I.: I'm Going In",
   "platform": "Windows, Linux (via Wine)",
   "outcome": "Works",
-  "model": "AI coding tools",
+  "model": "",
   "repos": [
    "https://github.com/slickdaddyy/IGI-RE"
   ],
@@ -4642,7 +6257,7 @@
   ],
   "other_links": [],
   "added_at": "2026-10-27T10:01:06.324934+00:00",
-  "updated_at": "2026-11-22T12:01:00.618786+00:00"
+  "updated_at": "2026-10-27T10:01:06.324934+00:00"
  },
  {
   "slug": "/p/san-francisco-rush-2049-dreamcast-a48f5144",
@@ -4678,7 +6293,7 @@
   "target": "Rally Trophy 1.01",
   "platform": "Windows",
   "outcome": "Research",
-  "model": "AI coding agents",
+  "model": "",
   "repos": [
    "https://github.com/gunnaraas/rallytrophy"
   ],
@@ -4750,9 +6365,9 @@
   "slug": "/p/ace-combat-04-shattered-skies-c1709f8d",
   "title": "ProjectStonehenge: Native PC Port of Ace Combat 04",
   "target": "Ace Combat 04: Shattered Skies",
-  "platform": "Windows x64",
+  "platform": "Windows x64 | Linux x86-64",
   "outcome": "Works",
-  "model": "Anthropic models",
+  "model": "Claude",
   "repos": [
    "https://github.com/Onaga00/ProjectStonehenge"
   ],
@@ -4760,7 +6375,7 @@
    "https://x.com/i/status/2114481803796861088"
   ],
   "added_at": "2026-10-26T17:01:04.603688+00:00",
-  "updated_at": "2026-10-26T17:01:04.603688+00:00"
+  "updated_at": "2026-11-27T20:00:55.999348+00:00"
  },
  {
   "slug": "/p/sim-rpg-maker-95-ac05f490",
@@ -4923,14 +6538,14 @@
   "title": "Ported Touhou Reiiden (PC-98) to C# using the ReC98 decompilation, with Claude",
   "target": "Touhou Reiiden (The Highly Responsive to Prayers)",
   "platform": "Windows x64",
-  "outcome": "Partial",
+  "outcome": "Works",
   "model": "Claude",
   "repos": [
    "https://github.com/Felipe-Gomes-Amorim/touhou-reiiden-port"
   ],
   "other_links": [],
   "added_at": "2026-10-25T10:31:35.02098+00:00",
-  "updated_at": "2026-10-25T10:31:35.02098+00:00"
+  "updated_at": "2026-11-24T02:00:53.192949+00:00"
  },
  {
   "slug": "/p/tom-clancy-s-ghost-recon-advanced-warfighter-xbox-f7da4634",
@@ -5050,7 +6665,7 @@
   "target": "Grand Theft Auto: Chinatown Wars (ULES-01347 v1.01)",
   "platform": "Windows x64",
   "outcome": "Research",
-  "model": "unspecified",
+  "model": "",
   "repos": [
    "https://github.com/benji-paname/regta-chinatown-wars-pc-port"
   ],
@@ -5200,7 +6815,7 @@
    "https://www.youtube.com/watch?v=CFubJLEGWzI&list=PLQ1YFt-p0Fok"
   ],
   "added_at": "2026-10-24T21:30:34.33662+00:00",
-  "updated_at": "2026-10-24T21:30:34.33662+00:00"
+  "updated_at": "2026-11-23T09:05:28.723229+00:00"
  },
  {
   "slug": "/p/street-fighter-alpha-3-us-dreamcast-f0d6973f",
@@ -5277,7 +6892,7 @@
   "title": "Reverse engineered the BerlinGreen GreenBox indoor garden for local Bluetooth control in Home Assistant, with Claude",
   "target": "BerlinGreen GreenBox",
   "platform": "Home Assistant",
-  "outcome": "Works",
+  "outcome": "Partial",
   "model": "Claude",
   "repos": [
    "https://github.com/theqmz/ha-greenbox"
@@ -5360,20 +6975,6 @@
   "updated_at": "2026-10-23T10:41:34.476166+00:00"
  },
  {
-  "slug": "/p/sega-model-3-099a4c25",
-  "title": "Supermodel: Sega Model 3 Arcade Emulator",
-  "target": "Sega Model 3",
-  "platform": "Windows, Linux, macOS",
-  "outcome": "Works",
-  "model": "Claude",
-  "repos": [
-   "https://github.com/trzy/Supermodel"
-  ],
-  "other_links": [],
-  "added_at": "2026-10-23T10:39:04.158015+00:00",
-  "updated_at": "2026-10-23T10:39:04.158015+00:00"
- },
- {
   "slug": "/p/the-simpsons-wrestling-b8846a6c",
   "title": "The Simpsons Wrestling Recompiled",
   "target": "The Simpsons Wrestling",
@@ -5435,7 +7036,7 @@
   "target": "The Sims: Bustin' Out (GBA)",
   "platform": "Game Boy Advance",
   "outcome": "Partial",
-  "model": "AI coding agents",
+  "model": "",
   "repos": [
    "https://github.com/DaBrown95/tsbodp"
   ],
@@ -5497,7 +7098,7 @@
   ],
   "other_links": [],
   "added_at": "2026-10-23T10:30:16.306862+00:00",
-  "updated_at": "2026-10-23T10:30:16.306862+00:00"
+  "updated_at": "2026-11-21T12:31:10.649063+00:00"
  },
  {
   "slug": "/p/super-bomberman-5-509e43ba",
@@ -5511,7 +7112,7 @@
   ],
   "other_links": [],
   "added_at": "2026-10-23T10:27:32.120574+00:00",
-  "updated_at": "2026-11-22T13:30:57.715492+00:00"
+  "updated_at": "2026-10-23T10:27:32.120574+00:00"
  },
  {
   "slug": "/p/pc-engine-turbografx-16-01ded046",
@@ -5554,20 +7155,6 @@
   "other_links": [],
   "added_at": "2026-10-23T10:23:48.738336+00:00",
   "updated_at": "2026-11-22T13:00:56.428412+00:00"
- },
- {
-  "slug": "/p/american-conquest-c6684d5c",
-  "title": "Reimplemented the American Conquest engine in Rust, running the original data natively and in the browser, with Claude",
-  "target": "American Conquest",
-  "platform": "Windows, Linux, Web",
-  "outcome": "Partial",
-  "model": "Claude",
-  "repos": [
-   "https://github.com/GeneralPawz/acr"
-  ],
-  "other_links": [],
-  "added_at": "2026-10-23T10:22:59.183246+00:00",
-  "updated_at": "2026-10-23T10:22:59.183246+00:00"
  },
  {
   "slug": "/p/nfl-street-2-gamecube-3a63c872",
@@ -5626,20 +7213,6 @@
   "updated_at": "2026-10-23T06:52:51.097499+00:00"
  },
  {
-  "slug": "/p/star-fox-usa-rev-2-9a15b7b8",
-  "title": "Project Arwing: Star Fox Recompilation",
-  "target": "Star Fox (USA) (Rev 2)",
-  "platform": "Windows, macOS, Linux",
-  "outcome": "Works",
-  "model": "Claude Opus 5.5",
-  "repos": [
-   "https://github.com/carlosrmz009/arwing"
-  ],
-  "other_links": [],
-  "added_at": "2026-10-23T06:43:30.98195+00:00",
-  "updated_at": "2026-10-23T06:43:30.98195+00:00"
- },
- {
   "slug": "/p/nebula-cloud90-0ed758b5",
   "title": "Nebula Cloud90 Game Link Fork",
   "target": "Nebula Cloud90",
@@ -5687,7 +7260,7 @@
   "target": "Dragon Ball Z: Budokai Tenkaichi 3",
   "platform": "Linux, Windows 10/11, macOS (experimental)",
   "outcome": "Works",
-  "model": "AI",
+  "model": "",
   "repos": [
    "https://github.com/z3xox/Tenkaichi3Decomp"
   ],
@@ -5741,17 +7314,17 @@
  },
  {
   "slug": "/p/railroad-tycoon-2-227c2c2b",
-  "title": "Recreated Railroad Tycoon 2 from reverse engineering, matching the original on 131 test cases, with Claude",
+  "title": "Recreated Railroad Tycoon 2 from reverse engineering, matching the original on 131 test cases",
   "target": "Railroad Tycoon 2",
   "platform": "Linux, Windows, macOS",
-  "outcome": "Partial",
+  "outcome": "Works",
   "model": "Claude",
   "repos": [
    "https://github.com/pedryvo/rrt2-decomp"
   ],
   "other_links": [],
   "added_at": "2026-10-23T06:16:51.67254+00:00",
-  "updated_at": "2026-10-23T06:16:51.67254+00:00"
+  "updated_at": "2026-11-25T22:31:03.147731+00:00"
  },
  {
   "slug": "/p/parkan-iron-strategy-dc28bd1e",
@@ -5773,7 +7346,7 @@
   "target": "Sid Meier's Civilization (MS-DOS)",
   "platform": "MS-DOS",
   "outcome": "Works",
-  "model": "OpenAI LLMs, Anthropic LLMs, Google LLMs",
+  "model": "OpenAI LLMs, Claude, Gemini",
   "repos": [
    "https://github.com/sjmelia/civd"
   ],
@@ -5929,7 +7502,7 @@
   "target": "Unspecified game map/mission data",
   "platform": "PC",
   "outcome": "Research",
-  "model": "AI model (unspecified)",
+  "model": "",
   "repos": [],
   "other_links": [
    "https://x.com/i/status/2112305683047629180"
@@ -6145,7 +7718,7 @@
   ],
   "other_links": [],
   "added_at": "2026-10-19T07:57:51.049252+00:00",
-  "updated_at": "2026-10-19T07:57:51.049252+00:00"
+  "updated_at": "2026-11-21T16:57:00.77051+00:00"
  },
  {
   "slug": "/p/prince-of-persia-sands-xbox-recomp-claude",
@@ -7381,7 +8954,7 @@
   ],
   "other_links": [],
   "added_at": "2026-10-15T04:07:42.245207+00:00",
-  "updated_at": "2026-10-15T04:07:42.245207+00:00"
+  "updated_at": "2026-11-21T16:57:00.77051+00:00"
  },
  {
   "slug": "/p/killzone-ps2-recomp-claude-code",

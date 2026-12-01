@@ -1,5 +1,35 @@
 [
   {
+    "slug": "/p/k-on-houkago-live-f33b0e07",
+    "title": "K-on Houkago Live!! matching decompilation project performed by DavithosLab",
+    "outcome": "Research",
+    "repos_listed": []
+  },
+  {
+    "slug": "/p/crazy-taxi-dreamcast-5021472c",
+    "title": "Rebuilt Crazy Taxi (Dreamcast) into C code with Claude",
+    "outcome": "Works",
+    "repos_listed": []
+  },
+  {
+    "slug": "/p/game-boy-roms-13d030c8",
+    "title": "Recompiling Game Boy games for the Sega Master System using AI",
+    "outcome": "Partial",
+    "repos_listed": []
+  },
+  {
+    "slug": "/p/hellcats-over-the-pacific-f522b0b5",
+    "title": "Hellcats Over The Pacific: Matyo rebuilds a 1991 Macintosh flight game with Claude and Godot",
+    "outcome": "Partial",
+    "repos_listed": []
+  },
+  {
+    "slug": "/p/vampire-the-masquerade-bloodlines-d47d300d",
+    "title": "Vampire: The Masquerade \u2013 Bloodlines decompilation project uses AI agents",
+    "outcome": "Research",
+    "repos_listed": []
+  },
+  {
     "slug": "/p/stunt-car-racer-1989-f4d76437",
     "title": "Scientific Brad reverses Stunt Car Racer (Amiga) using Ghidra and Gemini",
     "outcome": "Research",
@@ -25,7 +55,7 @@
   },
   {
     "slug": "/p/street-fighter-the-movie-snes-port-f4b8b4ff",
-    "title": "Street Fighter the Movie toward SNES: Old Man Rukus credits AI/Ghidra symbol naming",
+    "title": "Old Man Rukus ports Street Fighter the Movie to SNES using Ghidra and AI",
     "outcome": "Research",
     "repos_listed": []
   },

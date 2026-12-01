@@ -1,6 +1,158 @@
 [
   {
     "id": "r001",
+    "repo": "https://github.com/N0zoM1z0/th128",
+    "title": "Reconstructing the original Japanese TH12.8 version 1.00a executable",
+    "platform": "Windows i386",
+    "outcome": "Research",
+    "slug": "/p/fairy-wars-th12-8-5b20f5d2"
+  },
+  {
+    "id": "r002",
+    "repo": "https://github.com/lemiur/shh-decomp",
+    "title": "Reconstructed Silent Hill: Homecoming (PC) into a matching C++ codebase with Claude",
+    "platform": "Windows 10 or 11, x64",
+    "outcome": "Research",
+    "slug": "/p/silent-hill-homecoming-pc-51a2b029"
+  },
+  {
+    "id": "r003",
+    "repo": "https://github.com/lemiur/gormiti-decomp",
+    "title": "Reconstructed Gormiti: The Lords of Nature! (Wii) into a matching C/C++ source project",
+    "platform": "Windows 10 or 11",
+    "outcome": "Research",
+    "slug": "/p/gormiti-the-lords-of-nature-wii-e919538f"
+  },
+  {
+    "id": "r004",
+    "repo": "https://github.com/johnatan28/GabrielRecomp",
+    "title": "Recompiled Van Helsing (Original Xbox) into a native PC port with GabrielRecomp",
+    "platform": "Windows x64",
+    "outcome": "Research",
+    "slug": "/p/van-helsing-original-xbox-d05e4287"
+  },
+  {
+    "id": "r005",
+    "repo": "https://github.com/ajellia81-cmd/SMO-iOS",
+    "title": "Recompiled Super Mario Odyssey (Switch) into a native iOS port with Claude",
+    "platform": "iOS",
+    "outcome": "Research",
+    "slug": "/p/super-mario-odyssey-a407893d"
+  },
+  {
+    "id": "r006",
+    "repo": "https://github.com/DovaSinS/DovaSins-Skyrim",
+    "title": "DovahKin re-implements Skyrim Special Edition assets in Unreal Engine 5.",
+    "platform": "Windows 10 / 11 64-bit",
+    "outcome": "Research",
+    "slug": "/p/skyrim-special-edition-99b45f8a"
+  },
+  {
+    "id": "r007",
+    "repo": "https://github.com/oneup03/Tooie3D",
+    "title": "Recompiled Banjo-Tooie (N64) for Nintendo 3DS with stereoscopic 3D",
+    "platform": "Nintendo 3DS",
+    "outcome": "Research",
+    "slug": "/p/banjo-tooie-f021e788"
+  },
+  {
+    "id": "r008",
+    "repo": "https://github.com/jamescoward/ff8-decomp",
+    "title": "Decompiled Final Fantasy VIII (PS1) using an automated agent loop with Claude",
+    "platform": "PlayStation 1",
+    "outcome": "Research",
+    "slug": "/p/final-fantasy-viii-ps1-usa-slus-008-92-17773682"
+  },
+  {
+    "id": "r009",
+    "repo": "https://github.com/DeLuca92/DuskOnPS3",
+    "title": "DeLuca92/DuskOnPS3 is an experimental native port of Twilight Princess to PlayStation 3",
+    "platform": "PlayStation 3",
+    "outcome": "Research",
+    "slug": "/p/duskonps3-3d9e24ff"
+  },
+  {
+    "id": "r010",
+    "repo": "https://github.com/Fuuzetsu/tenchu-2-decomp",
+    "title": "Fuuzetsu/tenchu-2-decomp is a work-in-progress matching decompilation of Rittai Ninja Katsugeki: Tenchu 2",
+    "platform": "PlayStation",
+    "outcome": "Research",
+    "slug": "/p/rittai-ninja-katsugeki-tenchu-2-slps-03040-3d46a5d6"
+  },
+  {
+    "id": "r011",
+    "repo": "https://github.com/finalpantasy/star-road-recomp",
+    "title": "Star Road Recomp creates a native Windows PC port of Super Mario RPG",
+    "platform": "Windows",
+    "outcome": "Research",
+    "slug": "/p/super-mario-rpg-nintendo-switch-2023-remake-602ea241"
+  },
+  {
+    "id": "r012",
+    "repo": "https://github.com/LeLiamn/SW2EPC",
+    "title": "Reversed Samurai Warriors 2: Empires (PS2) with Claude",
+    "platform": "PlayStation 2",
+    "outcome": "Research",
+    "slug": "/p/samurai-warriors-2-empires-ps2-2735137b"
+  },
+  {
+    "id": "r013",
+    "repo": "https://github.com/shindakun/additional-1-and-2-translation-research",
+    "title": "Reversed King's Field Additional I and II (PSP) file formats and game engine structures with Claude",
+    "platform": "PSP",
+    "outcome": "Research",
+    "slug": "/p/king-s-field-additional-i-and-ii-3bbafbdb"
+  },
+  {
+    "id": "r014",
+    "repo": "https://github.com/YggdrasziI/invizimals-decomp",
+    "title": "YggdrasziI/invizimals-decomp is a work-in-progress matching decompilation of Invizimals for the PlayStation Portable.",
+    "platform": "PlayStation Portable",
+    "outcome": "Research",
+    "slug": "/p/invizimals-0c3068a9"
+  },
+  {
+    "id": "r015",
+    "repo": "https://github.com/indieindie7/quarantine-decomp",
+    "title": "Reverse-engineered Quarantine (1994) builds and Godot renderer prototype",
+    "platform": "DOS, PlayStation, Sega Saturn, 3DO",
+    "outcome": "Research",
+    "slug": "/p/quarantine-1994-b4f02818"
+  },
+  {
+    "id": "r016",
+    "repo": "https://github.com/Cenzo239/radiant-dawn-decomp",
+    "title": "Cenzo239/radiant-dawn-decomp provides a matching decompilation of Fire Emblem: Radiant Dawn for the Wii",
+    "platform": "Wii",
+    "outcome": "Research",
+    "slug": "/p/fire-emblem-radiant-dawn-036fed89"
+  },
+  {
+    "id": "r017",
+    "repo": "https://github.com/Qilin1066/RidgeRacer7--QilinRecomp",
+    "title": "Recompiled Ridge Racer 7 (PS3) into a native C++23 port with Claude",
+    "platform": "Windows, Linux, macOS",
+    "outcome": "Research",
+    "slug": "/p/ridge-racer-7-1df50588"
+  },
+  {
+    "id": "r018",
+    "repo": "https://github.com/Qilin1066/ToyCommander-QilinRecomp",
+    "title": "Toy Commander (Dreamcast) static recompilation project with Claude",
+    "platform": "Windows, Linux, macOS",
+    "outcome": "Research",
+    "slug": "/p/toy-commander-422605f3"
+  },
+  {
+    "id": "r019",
+    "repo": "https://github.com/ramonDias07/MGSTTS-nx",
+    "title": "Recompiled Metal Gear Solid: The Twin Snakes (GameCube) for Nintendo Switch with MGSTTS-nx",
+    "platform": "Nintendo Switch",
+    "outcome": "Research",
+    "slug": "/p/metal-gear-solid-the-twin-snakes-dc894427"
+  },
+  {
+    "id": "r020",
     "repo": "https://github.com/BrammekeTV/monsterlab-decomp",
     "title": "Decompiling Monster Lab for the Wii with Claude",
     "platform": "Wii (PowerPC)",
@@ -8,7 +160,7 @@
     "slug": "/p/monster-lab-wii-decompilation-pc-port-claude"
   },
   {
-    "id": "r002",
+    "id": "r021",
     "repo": "https://github.com/SomeoneIsWorking/tomba2-decomp",
     "title": "Started a Tomba! 2 (PS1) decompilation with Claude and other LLMs",
     "platform": "PS1",
@@ -16,7 +168,7 @@
     "slug": "/p/tomba-2-ps1-decompilation-llm-claude"
   },
   {
-    "id": "r003",
+    "id": "r022",
     "repo": "https://github.com/AngeloGalav/sh3-vita",
     "title": "Porting Silent Hill 3 (PC) to the PlayStation Vita by static recompilation with AI agents",
     "platform": "Windows x86 to PlayStation Vita",
@@ -24,7 +176,7 @@
     "slug": "/p/silent-hill-3-playstation-vita-static-recomp-ai"
   },
   {
-    "id": "r004",
+    "id": "r023",
     "repo": "https://github.com/teclilla18/sonic-heroes-recomp",
     "title": "Recompiling Sonic Heroes for GameCube toward Switch and PC with Claude agents",
     "platform": "GameCube to Nintendo Switch homebrew and PC",
@@ -32,7 +184,7 @@
     "slug": "/p/sonic-heroes-gamecube-static-recomp-claude"
   },
   {
-    "id": "r005",
+    "id": "r024",
     "repo": "https://github.com/extremecodetv/scream-rs",
     "title": "scream-rs, a Rust reimplementation of the SCream engine behind Scratches: Director's Cut",
     "platform": "Windows to Rust",
@@ -40,7 +192,7 @@
     "slug": "/p/scratches-scream-engine-rust-reimplementation-claude"
   },
   {
-    "id": "r006",
+    "id": "r025",
     "repo": "https://github.com/nicoSWD/psx-recomp",
     "title": "A PlayStation 1 static recompiler and runtime developed with Claude Code",
     "platform": "PlayStation 1 to native",
@@ -48,7 +200,7 @@
     "slug": "/p/psx-recomp-static-recompiler-claude-code"
   },
   {
-    "id": "r007",
+    "id": "r026",
     "repo": "https://github.com/celsowm/vf2-decomp",
     "title": "Clean-room C decompilation research of Virtua Fighter 2 on Sega Model 2A with Claude",
     "platform": "Sega Model 2A arcade",
@@ -56,7 +208,7 @@
     "slug": "/p/virtua-fighter-2-model-2a-clean-room-decomp-claude"
   },
   {
-    "id": "r008",
+    "id": "r027",
     "repo": "https://github.com/TheRealestNwah/skate-recomp",
     "title": "Research toward a native PC port of skate. (Xbox 360) with Claude Code and Codex",
     "platform": "Xbox 360 to Windows",
@@ -64,7 +216,7 @@
     "slug": "/p/skate-xbox-360-recomp-claude-codex"
   },
   {
-    "id": "r009",
+    "id": "r028",
     "repo": "https://github.com/Gui-Tora/dmc-recomp",
     "title": "PS2 static recompilation of Devil May Cry (PAL) with Claude, still short of gameplay",
     "platform": "PlayStation 2 to native PC",
@@ -72,7 +224,7 @@
     "slug": "/p/dmc-ps2-static-recomp-claude"
   },
   {
-    "id": "r010",
+    "id": "r029",
     "repo": "https://github.com/bloodborne-native/bloodborne-recomp",
     "title": "Recompiled Bloodborne (PS4) into a native library with static recompilation",
     "platform": "macOS (arm64/x86-64)",
@@ -80,7 +232,7 @@
     "slug": "/p/bloodborne-ps4-cusa03173-1-09-f14e47f8"
   },
   {
-    "id": "r011",
+    "id": "r030",
     "repo": "https://github.com/DCRecomp/HeadHunterRecomp",
     "title": "Head Hunter (Dreamcast) recompiled into a native Windows x64 application with Claude",
     "platform": "Windows x64",
@@ -88,7 +240,7 @@
     "slug": "/p/head-hunter-da6b5e6d"
   },
   {
-    "id": "r012",
+    "id": "r031",
     "repo": "https://github.com/reverseengineeringgameswithai/ABugsLifePS1",
     "title": "Reverse engineered A Bug's Life (PS1) using Claude Opus 5.5",
     "platform": "PlayStation (PS1)",
@@ -96,7 +248,7 @@
     "slug": "/p/a-bug-s-life-ps1-ddf9bca4"
   },
   {
-    "id": "r013",
+    "id": "r032",
     "repo": "https://github.com/TheSlackbringer/dbziw-recomp",
     "title": "Recompiled Dragon Ball Z: Infinite World (PS2) into a native PC port with Claude",
     "platform": "Windows, Linux",
@@ -104,7 +256,7 @@
     "slug": "/p/dragon-ball-z-infinite-world-3376f062"
   },
   {
-    "id": "r014",
+    "id": "r033",
     "repo": "https://github.com/BurnoutDecomp/b5-decomp",
     "title": "Reconstructed Burnout 5 C++ source code using a collaborative decompilation workflow",
     "platform": "PC",
@@ -112,7 +264,7 @@
     "slug": "/p/burnout-5-c87eafec"
   },
   {
-    "id": "r015",
+    "id": "r034",
     "repo": "https://github.com/liolu/pokemon-dash-decomp",
     "title": "Decompiled Pokemon Dash (Nintendo DS) using DS Decomp Studio and Claude Opus 5.5",
     "platform": "Nintendo DS",
@@ -120,15 +272,15 @@
     "slug": "/p/pokemon-dash-usa-900e67d6"
   },
   {
-    "id": "r016",
-    "repo": "https://github.com/mstan/MegaManX5Recomp",
-    "title": "MegaManX5Recomp enables experimental co-op play for Mega Man X5 on PC",
-    "platform": "Windows",
+    "id": "r035",
+    "repo": "https://github.com/Anaphygon/un5-nx",
+    "title": "Recompiled Naruto Shippuden: Ultimate Ninja 5 (PS2) into a native port for Nintendo Switch and macOS with Claude",
+    "platform": "Nintendo Switch, macOS",
     "outcome": "Research",
-    "slug": "/p/mega-man-x5-usa-slus-01334-883c0b45"
+    "slug": "/p/naruto-shippuden-ultimate-ninja-5-5acc7f27"
   },
   {
-    "id": "r017",
+    "id": "r036",
     "repo": "https://github.com/Sinon-Hecate-II/awdordc-decomp",
     "title": "Decompilation of Advance Wars: Days of Ruin for Nintendo DS",
     "platform": "Nintendo DS",
@@ -136,7 +288,7 @@
     "slug": "/p/advance-wars-days-of-ruin-bd7f2bea"
   },
   {
-    "id": "r018",
+    "id": "r037",
     "repo": "https://github.com/N0zoM1z0/th11",
     "title": "Reconstructing Touhou 11 (Subterranean Animism) byte for byte with an AI model and Ghidra",
     "platform": "Windows i386",
@@ -144,15 +296,7 @@
     "slug": "/p/th11-subterranean-animism-v1-00a-6d4e79f2"
   },
   {
-    "id": "r019",
-    "repo": "https://github.com/Yharnam-Hunters/Paleblood",
-    "title": "Paleblood: A Functional Decompilation of Bloodborne",
-    "platform": "Linux",
-    "outcome": "Research",
-    "slug": "/p/bloodborne-cusa03173-7fd36aed"
-  },
-  {
-    "id": "r020",
+    "id": "r038",
     "repo": "https://github.com/2ez4gcx/ff7-ps1-decomp",
     "title": "Final Fantasy VII (PS1) decompiled into C with Claude assistance",
     "platform": "PlayStation (USA)",
@@ -160,7 +304,7 @@
     "slug": "/p/final-fantasy-vii-ps1-cb7ac128"
   },
   {
-    "id": "r021",
+    "id": "r039",
     "repo": "https://github.com/cabi24/SFRush2049-Dreamcast-decomp",
     "title": "Started a byte-matching decompilation of San Francisco Rush 2049 (Dreamcast), with Claude",
     "platform": "Windows",
@@ -168,7 +312,7 @@
     "slug": "/p/san-francisco-rush-2049-dreamcast-a48f5144"
   },
   {
-    "id": "r022",
+    "id": "r040",
     "repo": "https://github.com/gunnaraas/rallytrophy",
     "title": "Rally Trophy Decompilation Project",
     "platform": "Windows",
@@ -176,7 +320,7 @@
     "slug": "/p/rally-trophy-1-01-7af8d6cf"
   },
   {
-    "id": "r023",
+    "id": "r041",
     "repo": "https://github.com/ZacheerKour/oceanic-stars-decomp",
     "title": "Started a byte-matching decompilation and PC port of Star Ocean: The Second Story (PS1), with Claude",
     "platform": "Windows 10/11",
@@ -184,7 +328,7 @@
     "slug": "/p/star-ocean-the-second-story-usa-ps1-1edb986b"
   },
   {
-    "id": "r024",
+    "id": "r042",
     "repo": "https://github.com/sigods/otogi1",
     "title": "Otogi: Myth of Demons Technical Preview",
     "platform": "Linux x86-64, Windows x86-64",
@@ -192,7 +336,7 @@
     "slug": "/p/otogi-myth-of-demons-c5f1d6b8"
   },
   {
-    "id": "r025",
+    "id": "r043",
     "repo": "https://github.com/matty45/Crackdown2-Decomp",
     "title": "Started a byte-matching decompilation of Crackdown 2 (Xbox 360) with the original XDK compiler, with Claude",
     "platform": "Xbox 360",
@@ -200,7 +344,7 @@
     "slug": "/p/crackdown-2-76c5f541"
   },
   {
-    "id": "r026",
+    "id": "r044",
     "repo": "https://github.com/Tzeentchnet/KillzoneMercenary-Recomp",
     "title": "Started a static recompilation of Killzone Mercenary (PS Vita) for Windows, with Claude",
     "platform": "Windows x64",
@@ -208,7 +352,7 @@
     "slug": "/p/killzone-mercenary-pcsa00107-598ec110"
   },
   {
-    "id": "r027",
+    "id": "r045",
     "repo": "https://github.com/EstebanPdN/sm64ds-3ds",
     "title": "Began a native Nintendo 3DS port of Super Mario 64 DS, with Codex and Claude",
     "platform": "Nintendo 3DS",
@@ -216,7 +360,7 @@
     "slug": "/p/super-mario-64-ds-08efd918"
   },
   {
-    "id": "r028",
+    "id": "r046",
     "repo": "https://github.com/PedroCavalcanti-coder/RE5-SteamVersion-RecompAndroid",
     "title": "Resident Evil 5: Gold Edition Static Recompilation",
     "platform": "Windows, Linux, Android ARM64",
@@ -224,7 +368,7 @@
     "slug": "/p/resident-evil-5-gold-edition-re5dx9-exe-9b6b9d1f"
   },
   {
-    "id": "r029",
+    "id": "r047",
     "repo": "https://github.com/benji-paname/regta-chinatown-wars-pc-port",
     "title": "ReGTA CTW: PC Recomp is an independent native port of Grand Theft Auto: Chinatown Wars for Windows x64.",
     "platform": "Windows x64",
@@ -232,7 +376,7 @@
     "slug": "/p/grand-theft-auto-chinatown-wars-ules-01347-v1-01-924f3f4b"
   },
   {
-    "id": "r030",
+    "id": "r048",
     "repo": "https://github.com/Indr1d-C0ld/688-Attack-Sub-Enhanced",
     "title": "688 Attack Sub Reborn Reverse Engineering",
     "platform": "MS-DOS",
@@ -240,7 +384,7 @@
     "slug": "/p/688-attack-sub-9a1d49f9"
   },
   {
-    "id": "r031",
+    "id": "r049",
     "repo": "https://github.com/rages4calm/pcenginerecomp",
     "title": "Built an experimental static recompiler for PC Engine / TurboGrafx-16 games",
     "platform": "Cross-platform",
@@ -248,7 +392,7 @@
     "slug": "/p/pc-engine-turbografx-16-01ded046"
   },
   {
-    "id": "r032",
+    "id": "r050",
     "repo": "https://github.com/kirklandsig/halo2-decompiled",
     "title": "Halo 2: an agent-assisted matching decompilation of an LTCG Xbox build",
     "platform": "Xbox",
@@ -256,7 +400,7 @@
     "slug": "/p/halo-2-xbox-retail-build-db711625"
   },
   {
-    "id": "r033",
+    "id": "r051",
     "repo": "https://github.com/mitsevox/nflstreet2",
     "title": "Decompilation of NFL Street 2 (GameCube) into a matching source project",
     "platform": "Linux x86-64, macOS ARM64",
@@ -264,7 +408,7 @@
     "slug": "/p/nfl-street-2-gamecube-3a63c872"
   },
   {
-    "id": "r034",
+    "id": "r052",
     "repo": "https://github.com/cstout816/steel-battalion-static-decomp",
     "title": "Began a static recompilation of the original Xbox game Steel Battalion for Windows, mostly with ChatGPT Codex",
     "platform": "Xbox (x86) to Windows (Direct3D 11)",
@@ -272,7 +416,7 @@
     "slug": "/p/steel-battalion-xbox-static-recomp-codex"
   },
   {
-    "id": "r035",
+    "id": "r053",
     "repo": "https://github.com/gustavocanepa/gt4-native",
     "title": "Began an experimental native PC port of Gran Turismo 4 from its matching decompilation",
     "platform": "PC (from PlayStation 2)",
@@ -280,7 +424,7 @@
     "slug": "/p/gran-turismo-4-native-pc-port-experiment"
   },
   {
-    "id": "r036",
+    "id": "r054",
     "repo": "https://github.com/Dryxio/reagent",
     "title": "Reverse engineering GTA San Andreas with autonomous LLM agents (ReAgent)",
     "platform": "Windows, POSIX",
