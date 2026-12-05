@@ -189,26 +189,33 @@ def screen_stats(path, at_seconds):
             start = pos
             while pos < len(data) and not data[pos:pos + 1].isspace(): pos += 1
             fields.append(data[start:pos])
-        if fields[0] != b"P6" or int(fields[3]) != 255:
-            return {"at_seconds": at_seconds, "format": fields[0].decode("ascii", "replace")}
+        maxval = int(fields[3])
+        if fields[0] != b"P6" or not 0 < maxval < 65536:
+            return {"at_seconds": at_seconds, "format": fields[0].decode("ascii", "replace"), "maxval": maxval}
         width, height = int(fields[1]), int(fields[2])
-        pixels = data[pos + 1:pos + 1 + width * height * 3]
+        # One byte per sample up to 255, two (big-endian) above it. xwdtopnm writes whatever the
+        # X visual implies, and that is not always 255.
+        wide = 2 if maxval > 255 else 1
+        step = 3 * wide
+        pixels = data[pos + 1:pos + 1 + width * height * step]
     except (IndexError, ValueError):
         return None
     counts = {}
-    for i in range(0, len(pixels) - 2, 9):  # every third pixel is plenty for a share
-        px = pixels[i:i + 3]
+    for i in range(0, len(pixels) - step + 1, 3 * step):  # every third pixel is plenty for a share
+        px = pixels[i:i + step]
         counts[px] = counts.get(px, 0) + 1
     if not counts:
         return None
     total = sum(counts.values())
     top, top_n = max(counts.items(), key=lambda kv: kv[1])
+    samples = [int.from_bytes(top[k * wide:(k + 1) * wide], "big") for k in range(3)]
+    rgb = [round(v * 255 / maxval) for v in samples]
     return {
         "at_seconds": at_seconds,
         "width": width,
         "height": height,
         "distinct_colors_sampled": len(counts),
-        "top_color": "#%02x%02x%02x" % (top[0], top[1], top[2]),
+        "top_color": "#%02x%02x%02x" % (rgb[0], rgb[1], rgb[2]),
         "top_color_share": round(top_n / total, 4),
     }
 

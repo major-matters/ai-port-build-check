@@ -215,7 +215,9 @@ jobs:
             exit 0
           fi
           # xwd (x11-apps) and netpbm are for the whole-screen captures; the run works without them.
-          sudo apt-get install -y -qq --no-install-recommends xvfb x11-utils x11-apps netpbm file > /tmp/smoke-apt.log 2>&1 || tail -n 5 /tmp/smoke-apt.log
+          # libxkbcommon-x11-0 is a runtime library several Rust windowing programs load by name;
+          # without it they stop before opening a window, which is a gap on the runner, not in the project.
+          sudo apt-get install -y -qq --no-install-recommends xvfb x11-utils x11-apps netpbm libxkbcommon-x11-0 file > /tmp/smoke-apt.log 2>&1 || tail -n 5 /tmp/smoke-apt.log
           chmod +x "$GITHUB_WORKSPACE/scripts/smoke-run.sh"
           bash "$GITHUB_WORKSPACE/scripts/smoke-run.sh" /tmp/target /tmp/clone.log > /tmp/smoke.json 2> /tmp/smoke.stderr
           echo "smoke-run exit: $?"
