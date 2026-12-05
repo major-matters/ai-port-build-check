@@ -19,7 +19,7 @@ Per-repository results are published as a dataset so the method can be checked. 
 
 ## Method
 
-1. A batch file under `batches/` lists repositories: `{id, repo, title, platform, outcome}`.
+1. A batch file under `batches/` lists repositories: `{id, repo, title, platform, outcome}`, with an optional `commit`.
 2. For each entry, a fresh runner checks that the repository still exists (`git ls-remote` plus the HTTP status), then shallow-clones it with submodules into `/tmp/target`, with a five-minute limit on the clone. Submodule URLs that use SSH (`git@github.com:`) are rewritten to HTTPS, because a runner holds no SSH key. If the recursive clone still fails, the harness falls back to a plain clone without submodules and records `submodules: "failed"`.
 3. The runner installs a common set of Ubuntu packages (listed in `scripts/apt-packages.txt`: SDL2 and its satellite libraries, GLEW, GLFW, OpenAL, Vulkan, X11 and Wayland headers, audio, image and compression libraries, clang, lld, nasm, meson, ninja and more). This step is best effort, never fails the run, and happens before the build timer starts.
 4. `scripts/detect-and-build.sh` then:
@@ -83,6 +83,10 @@ With the `smoke` input set to `1`, a repository that builds is also launched. Th
 | `not_built` | the build did not succeed on this run, so nothing was launched |
 
 The object also carries the chosen executable (paths shortened to `<repo>` and `<build>`), the candidate count, exit code, whether the budget ran out, seconds alive, the window titles, whether the output asked for files, the file names it mentioned, and the last lines of stdout and stderr. `scripts/export-smoke.py` turns a smoke run into a dataset; it puts Python packages and web apps in a `no_native_program` bucket rather than counting them as failures.
+
+A window being open says nothing about what is drawn in it. So at the 20-second check, and again 15 seconds later if the program is still running, the harness captures the whole virtual screen and records color statistics for each capture in `smoke.screens`: the size, how many distinct colors were seen in a one-in-three pixel sample, the most common color and its share. An empty virtual screen is one flat color, so a share near 1 means nothing was drawn. The captures themselves are uploaded as a separate artifact that GitHub deletes after one day. They are working material for reading a result by eye and are never part of the dataset.
+
+A batch entry may also carry a `commit` field (a full 40-character hash). The harness then tests that commit instead of today's head and records `pinned: ok` on the row, or `failed` if the commit could not be fetched, in which case the row is today's head. That is how a later run is compared with an earlier one of the same repository.
 
 What this proves: whether the program starts and what it does before a player adds their own copy of the game. What it does not prove: that the game is playable, that it runs on a desktop with a GPU, or anything about the files a player would have to supply.
 

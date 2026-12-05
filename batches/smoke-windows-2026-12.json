@@ -1,0 +1,162 @@
+[
+ {
+  "id": "p009",
+  "repo": "https://github.com/thypirate/syphon-filter-3-recomp",
+  "title": "Recompiled Syphon Filter 3 (USA) into a native PC port with Claude",
+  "platform": "Windows",
+  "outcome": "Partial",
+  "commit": "831622a799247703f89f28a94d68c2bf8bc4fd0f"
+ },
+ {
+  "id": "p027",
+  "repo": "https://github.com/AiODillen/SkyPC",
+  "title": "Recompiled Pokémon Mystery Dungeon: Explorers of Sky (NDS) into a native PC port with Claude",
+  "platform": "Linux, Windows",
+  "outcome": "Partial",
+  "commit": "2da46651e02e9badc0d13253ff5a3709bc34d667"
+ },
+ {
+  "id": "p071",
+  "repo": "https://github.com/tekrantgaming/whopping-recompilation-collection",
+  "title": "Recompiled Sneak King, Big Bumpin' and PocketBike Racer (Xbox 360) into a native port with Claude",
+  "platform": "Xbox 360",
+  "outcome": "Partial",
+  "commit": "9aea60276999a4a201112b74d24cdfaa68d98382"
+ },
+ {
+  "id": "p160",
+  "repo": "https://github.com/TechnicallyComputers/TwistedMetal4Recomp",
+  "title": "Recompiled Twisted Metal 4 (PlayStation) into a native PC port with AI agents",
+  "platform": "PlayStation to PC",
+  "outcome": "Partial",
+  "commit": "c75337f26e5809f024b1019846655ea418db4e07"
+ },
+ {
+  "id": "p190",
+  "repo": "https://github.com/thierbig/iwd2r",
+  "title": "Recovering the Icewind Dale II engine by decompilation with Claude and GLM workers",
+  "platform": "Windows x86 to Linux, Windows and macOS",
+  "outcome": "Partial",
+  "commit": "777884993f97e0ba7b037b7bb32adfcc8517c5f0"
+ },
+ {
+  "id": "p209",
+  "repo": "https://github.com/sirbilliams/Rollerbot-Android",
+  "title": "Reconstructed Rollerbot: A Time Journey for Android and Linux with Claude",
+  "platform": "Android, Linux",
+  "outcome": "Partial",
+  "commit": "a27d41a2a6cb116da8cb687fa17d34b24e64e822"
+ },
+ {
+  "id": "p258",
+  "repo": "https://github.com/alexbeavs-ps1-ports/driver-recomp",
+  "title": "Driver Recompiled: A PSX Recompilation Project",
+  "platform": "Windows x64",
+  "outcome": "Partial",
+  "commit": "798b68e560a1d896e48ec048655d615a5da1ef24"
+ },
+ {
+  "id": "p270",
+  "repo": "https://github.com/victor-takai/dragon-valor-recomp",
+  "title": "Dragon Valor Recompiled",
+  "platform": "Windows",
+  "outcome": "Partial",
+  "commit": "edf06014ff568d56820204da59cec3691495cc80"
+ },
+ {
+  "id": "p303",
+  "repo": "https://github.com/minty-hippo/amped3revamped",
+  "title": "Recompiled Amped 3 (Xbox 360) for modern Windows with ReXGlue and Claude",
+  "platform": "Windows, Linux and ARM Linux (from an Xbox 360 disc image)",
+  "outcome": "Partial",
+  "commit": "aa8b1762bfee41ae8dcbc67ffa75e04c5bafbedd"
+ },
+ {
+  "id": "p304",
+  "repo": "https://github.com/daaki85/darksun-recompiled",
+  "title": "Recompiled Dark Sun: Shattered Lands (DOS 1993) to a native program instead of DOSBox, with Claude",
+  "platform": "Windows and Linux (SDL)",
+  "outcome": "Partial",
+  "commit": "eda1aa302b32c91272bef76cd17f157e33a05195"
+ },
+ {
+  "id": "p324",
+  "repo": "https://github.com/mrOt4/babel-recomp",
+  "title": "Built Babel Recomp, a native port of Illusion of Gaia (SNES) for PC, Android and handhelds, with Claude Code",
+  "platform": "SNES to Linux / Windows / Android / consoles",
+  "outcome": "Partial",
+  "commit": "ef85e99ba4a958cde13c70c74dcf6365b977d780"
+ },
+ {
+  "id": "w020",
+  "repo": "https://github.com/VFansss/smashset-forever",
+  "title": "Reimplemented SmashSet (2000-2003) as a cross-platform engine named SmashSet Forever",
+  "platform": "Windows, Web, macOS",
+  "outcome": "Works",
+  "commit": "5a2d381219b9c7277e14afefa71883a00b0d4f72"
+ },
+ {
+  "id": "w035",
+  "repo": "https://github.com/Hatdagger/Carnage-heart-recomp",
+  "title": "Recompiled Carnage Heart (USA) into a native PC port with Claude",
+  "platform": "Linux, Windows, Android",
+  "outcome": "Works",
+  "commit": "696d9aff23df3bf5736bb166ec09d1079f5db04d"
+ },
+ {
+  "id": "w042",
+  "repo": "https://github.com/thefixinhixon/RageRecomp",
+  "title": "Recompiled Primal Rage (Atari Games) into a native Windows and Linux port with Claude",
+  "platform": "Windows 10+, Linux (glibc 2.29+)",
+  "outcome": "Works",
+  "commit": "3951d78a2b96e1c80fb7f97137802a817df19d25"
+ },
+ {
+  "id": "w048",
+  "repo": "https://github.com/okeBUDDY/wf-plus",
+  "title": "Recompiled Warning Forever (2005) into a native Rust port with Claude",
+  "platform": "Windows, Linux, Android, Web",
+  "outcome": "Works",
+  "commit": "583e20293a617eb444dfec1824d18bfb140bd2b4"
+ },
+ {
+  "id": "w054",
+  "repo": "https://github.com/gusdslara/supermonkeyballjr-recomp",
+  "title": "Recompiled Super Monkey Ball Jr. from GBA to native code for watches and phones with Claude",
+  "platform": "GBA to native (Wear OS, Android, desktop, web)",
+  "outcome": "Works",
+  "commit": "18a290d92fd8b8b62488a475913d0a5f8657ecd5"
+ },
+ {
+  "id": "w115",
+  "repo": "https://github.com/999sian/melee-pc",
+  "title": "Recompiled Super Smash Bros. Melee (NTSC-U 1.02) into a native PC port",
+  "platform": "Linux, Windows, macOS, Android, iOS",
+  "outcome": "Works",
+  "commit": "0fb0af3304d3469308b5574369a6ec86f145632f"
+ },
+ {
+  "id": "w125",
+  "repo": "https://github.com/RodoLy/HarvestMoonSnesDecomp",
+  "title": "SNES Harvest Moon: RodoLy uses AI to recover readable C and offers a native PC beta",
+  "platform": "Windows, Linux",
+  "outcome": "Works",
+  "commit": "30f7e6765f8de830f146074fcc624ad59c14f0d8"
+ },
+ {
+  "id": "w139",
+  "repo": "https://github.com/digows/cosmo",
+  "title": "Recompiled Cosmo's Cosmic Adventure into a native port for modern operating systems",
+  "platform": "macOS, Linux, Windows",
+  "outcome": "Works",
+  "commit": "7844b9126c54f074e643e0d5806c69e1e382d94b"
+ },
+ {
+  "id": "w161",
+  "repo": "https://github.com/Onaga00/ProjectStonehenge",
+  "title": "ProjectStonehenge: Native PC Port of Ace Combat 04",
+  "platform": "Windows x64 | Linux x86-64",
+  "outcome": "Works",
+  "commit": "07356c14f4ee9e37fc5020a576132fcf566b32d9"
+ }
+]

@@ -90,20 +90,37 @@ log "picked: $pick"
 export SDL_AUDIODRIVER=dummy ALSOFT_DRIVERS=null PULSE_SERVER=none
 cd "$(dirname "$pick")" || true
 start=$(date +%s)
+#    When xwd and netpbm are installed, the whole virtual screen is also captured at the window
+#    check and once more SECOND_SHOT_WAIT seconds later, so "a window opened" can be told apart
+#    from "a window opened and something was drawn in it". The captures are working material:
+#    only the color statistics computed from them go into the result.
+SECOND_SHOT_WAIT=${SMOKE_SECOND_SHOT_WAIT:-15}
 cat > /tmp/smoke-inner.sh <<INNER
 #!/usr/bin/env bash
+shot() {
+  command -v xwd >/dev/null 2>&1 && command -v xwdtopnm >/dev/null 2>&1 || return 0
+  xwd -root -silent 2>/dev/null | xwdtopnm 2>/dev/null > /tmp/smoke-screen-\$1.ppm || rm -f /tmp/smoke-screen-\$1.ppm
+  if [ -s /tmp/smoke-screen-\$1.ppm ] && command -v pnmtopng >/dev/null 2>&1; then
+    pnmtopng /tmp/smoke-screen-\$1.ppm > /tmp/smoke-screen-\$1.png 2>/dev/null || rm -f /tmp/smoke-screen-\$1.png
+  fi
+  return 0
+}
 "$pick" > /tmp/smoke.stdout 2> /tmp/smoke.stderr &
 pid=\$!
 sleep $WINDOW_WAIT
 if kill -0 \$pid 2>/dev/null; then
   xwininfo -root -tree 2>/dev/null | grep -E '^\s+0x[0-9a-f]+ ' | grep -v 'has no name' | sed -E 's/^\s+0x[0-9a-f]+ //' | head -n 10 > /tmp/smoke.windows || true
   printf 'alive_at_window_check\n' > /tmp/smoke.alive
+  shot 1
+  sleep $SECOND_SHOT_WAIT
+  if kill -0 \$pid 2>/dev/null; then shot 2; fi
 fi
 wait \$pid
 echo \$? > /tmp/smoke.exit
 INNER
 chmod +x /tmp/smoke-inner.sh
 : > /tmp/smoke.windows; rm -f /tmp/smoke.alive; : > /tmp/smoke.exit
+rm -f /tmp/smoke-screen-1.ppm /tmp/smoke-screen-2.ppm /tmp/smoke-screen-1.png /tmp/smoke-screen-2.png
 timeout --kill-after=10s "${SECONDS_BUDGET}s" xvfb-run -a -s "-screen 0 1280x720x24" /tmp/smoke-inner.sh
 tstatus=$?
 end=$(date +%s)
@@ -155,6 +172,52 @@ else:
 vendored_only = os.environ.get("VENDORED_ONLY") == "1"
 if vendored_only and outcome not in ("crashed",):
     outcome = "vendored_tool_only"
+
+def screen_stats(path, at_seconds):
+    """Color statistics of one whole-screen capture (binary PPM). An empty virtual screen is one flat color."""
+    try:
+        with open(path, "rb") as fh: data = fh.read()
+    except OSError:
+        return None
+    try:
+        fields, pos = [], 0
+        while len(fields) < 4:
+            while data[pos:pos + 1].isspace(): pos += 1
+            if data[pos:pos + 1] == b"#":
+                while data[pos:pos + 1] not in (b"\n", b""): pos += 1
+                continue
+            start = pos
+            while pos < len(data) and not data[pos:pos + 1].isspace(): pos += 1
+            fields.append(data[start:pos])
+        if fields[0] != b"P6" or int(fields[3]) != 255:
+            return {"at_seconds": at_seconds, "format": fields[0].decode("ascii", "replace")}
+        width, height = int(fields[1]), int(fields[2])
+        pixels = data[pos + 1:pos + 1 + width * height * 3]
+    except (IndexError, ValueError):
+        return None
+    counts = {}
+    for i in range(0, len(pixels) - 2, 9):  # every third pixel is plenty for a share
+        px = pixels[i:i + 3]
+        counts[px] = counts.get(px, 0) + 1
+    if not counts:
+        return None
+    total = sum(counts.values())
+    top, top_n = max(counts.items(), key=lambda kv: kv[1])
+    return {
+        "at_seconds": at_seconds,
+        "width": width,
+        "height": height,
+        "distinct_colors_sampled": len(counts),
+        "top_color": "#%02x%02x%02x" % (top[0], top[1], top[2]),
+        "top_color_share": round(top_n / total, 4),
+    }
+
+window_wait = int(os.environ.get("SMOKE_WINDOW_WAIT", "20"))
+second_wait = int(os.environ.get("SMOKE_SECOND_SHOT_WAIT", "15"))
+screens = [s for s in (
+    screen_stats("/tmp/smoke-screen-1.ppm", window_wait),
+    screen_stats("/tmp/smoke-screen-2.ppm", window_wait + second_wait),
+) if s]
 print(json.dumps({
     "outcome": outcome,
     "executable": pick.replace("/tmp/target", "<repo>").replace("/tmp/build", "<build>"),
@@ -164,6 +227,7 @@ print(json.dumps({
     "seconds_alive": alive,
     "alive_at_window_check": alive_at_check,
     "windows": windows,
+    "screens": screens,
     "asked_for_files": bool(asks),
     "vendored_only": vendored_only,
     "mentioned_files": mentioned,

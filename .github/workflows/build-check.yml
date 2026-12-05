@@ -94,6 +94,8 @@ jobs:
       TARGET_TITLE: ${{ matrix.title }}
       TARGET_PLATFORM: ${{ matrix.platform }}
       TARGET_OUTCOME: ${{ matrix.outcome }}
+      # Optional in a batch entry: the exact commit to test. Empty means today's head.
+      TARGET_COMMIT: ${{ matrix.commit }}
       BUILD_TIMEOUT_MINUTES: ${{ needs.plan.outputs.timeout }}
       SMOKE: ${{ inputs.smoke }}
     steps:
@@ -149,9 +151,32 @@ jobs:
               reason="git_exit_$status"
             fi
           fi
+          # A batch entry may name the exact commit to test, so a rerun can be compared with an
+          # earlier run of the same repository. The value comes from our own batch file and must
+          # be a full 40-character hash; anything else is refused, and a failed pin is recorded.
+          pinned="none"
+          if [ "$status" = "0" ] && [ -n "${TARGET_COMMIT:-}" ]; then
+            if printf '%s' "$TARGET_COMMIT" | grep -Eq '^[0-9a-f]{40}$'; then
+              if timeout --kill-after=20s 5m git -C /tmp/target fetch --depth 1 origin "$TARGET_COMMIT" >> /tmp/clone.log 2>&1 \
+                 && git -C /tmp/target checkout -q --detach FETCH_HEAD >> /tmp/clone.log 2>&1; then
+                pinned="ok"
+                if [ -f /tmp/target/.gitmodules ]; then
+                  timeout --kill-after=20s 5m git -C /tmp/target submodule update --init --recursive --depth 1 >> /tmp/clone.log 2>&1 || submodules="failed"
+                fi
+              else
+                pinned="failed"
+              fi
+            else
+              pinned="bad_value"
+            fi
+            # The smoke step treats files newer than this log as build products, so the log must be
+            # written after the checkout has finished touching the tree.
+            echo "--- commit pin: $pinned ---" >> /tmp/clone.log
+          fi
           echo "status=$status" >> "$GITHUB_OUTPUT"
           echo "reason=$reason" >> "$GITHUB_OUTPUT"
           echo "submodules=$submodules" >> "$GITHUB_OUTPUT"
+          echo "pinned=$pinned" >> "$GITHUB_OUTPUT"
           tail -n 40 /tmp/clone.log || true
           exit 0
 
@@ -189,7 +214,8 @@ jobs:
             echo "build did not succeed; nothing to run"
             exit 0
           fi
-          sudo apt-get install -y -qq --no-install-recommends xvfb x11-utils file > /tmp/smoke-apt.log 2>&1 || tail -n 5 /tmp/smoke-apt.log
+          # xwd (x11-apps) and netpbm are for the whole-screen captures; the run works without them.
+          sudo apt-get install -y -qq --no-install-recommends xvfb x11-utils x11-apps netpbm file > /tmp/smoke-apt.log 2>&1 || tail -n 5 /tmp/smoke-apt.log
           chmod +x "$GITHUB_WORKSPACE/scripts/smoke-run.sh"
           bash "$GITHUB_WORKSPACE/scripts/smoke-run.sh" /tmp/target /tmp/clone.log > /tmp/smoke.json 2> /tmp/smoke.stderr
           echo "smoke-run exit: $?"
@@ -202,6 +228,7 @@ jobs:
           CLONE_STATUS: ${{ steps.clone.outputs.status }}
           CLONE_REASON: ${{ steps.clone.outputs.reason }}
           SUBMODULES: ${{ steps.clone.outputs.submodules }}
+          PINNED: ${{ steps.clone.outputs.pinned }}
           BUILD_STATUS: ${{ steps.build.outputs.status }}
           RUNNER_LABEL: ${{ runner.os }}-${{ runner.arch }}
           RUN_ID: ${{ github.run_id }}
@@ -249,6 +276,7 @@ jobs:
               "commit": inner.get("commit") or git("rev-parse", "HEAD"),
               "last_commit_date": inner.get("last_commit_date") or git("log", "-1", "--format=%cI"),
               "submodules": env.get("SUBMODULES") or "none",
+              "pinned": env.get("PINNED") or "none",
               "build_system": inner.get("build_system"),
               "build_dir": inner.get("build_dir"),
               "build_command": inner.get("build_command"),
@@ -277,6 +305,14 @@ jobs:
           with open(f"result/{tid}.json", "w") as fh:
               json.dump(out, fh, indent=2)
 
+          # Whole-screen captures from the smoke step go into their own short-lived artifact.
+          # They are working material for reading a result, never part of the dataset.
+          os.makedirs("screens", exist_ok=True)
+          for n in (1, 2):
+              src = f"/tmp/smoke-screen-{n}.png"
+              if os.path.exists(src) and os.path.getsize(src) > 0:
+                  shutil.copy(src, f"screens/{tid}-screen-{n}.png")
+
           log_src = "/tmp/build.log" if os.path.exists("/tmp/build.log") else "/tmp/clone.log"
           lines = []
           if os.path.exists(log_src):
@@ -294,6 +330,15 @@ jobs:
           path: result/
           retention-days: 90
           if-no-files-found: error
+
+      - name: Upload screen captures (kept one day; not part of the dataset)
+        if: env.SMOKE == '1'
+        uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02 # v4.6.2
+        with:
+          name: screens-${{ matrix.id }}
+          path: screens/
+          retention-days: 1
+          if-no-files-found: ignore
 
   collect:
     needs: [plan, build]
